@@ -4,14 +4,17 @@ import * as bcrypt from 'bcrypt';
 const prisma = new PrismaClient();
 
 async function main() {
-  const defaultPassword = process.env.ADMIN_PASSWORD || '12345678';
+  const defaultPassword = process.env.ADMIN_PASSWORD || 'BwaAdmin2026!Secure';
+  if (!process.env.ADMIN_PASSWORD) {
+    console.warn('⚠️ AVERTISSEMENT : ADMIN_PASSWORD non défini dans .env, mot de passe temporaire appliqué.');
+  }
   const saltRounds = 10;
   const passwordHash = await bcrypt.hash(defaultPassword, saltRounds);
 
   const executiveAccounts = [
     {
       email: 'admin@bittonik.com',
-      name: 'Admin Système BWTA',
+      name: 'Admin Système BWA',
       role: 'ADMIN',
     },
     {
@@ -26,17 +29,17 @@ async function main() {
     },
     {
       email: 'secretaire@bittonik.com',
-      name: 'Secrétariat Général BWTA',
+      name: 'Secrétariat Général BWA',
       role: 'SECRETAIRE',
     },
     {
       email: 'tresorier@bittonik.com',
-      name: 'Trésorerie Centrale BWTA',
+      name: 'Trésorerie Centrale BWA',
       role: 'TRESORIER',
     },
   ];
 
-  console.log('🔄 Initialisation / Vérification des comptes exécutifs de test BWTA...');
+  console.log('🔄 Initialisation / Vérification des comptes exécutifs BWA...');
 
   for (const acc of executiveAccounts) {
     const existing = await prisma.adminUser.findUnique({

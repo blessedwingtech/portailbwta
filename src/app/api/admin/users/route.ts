@@ -1,10 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { PrismaClient } from '@prisma/client'
+import { prisma } from '@/lib/prisma'
 import bcrypt from 'bcrypt'
 import { getServerSession } from 'next-auth/next'
-import { authOptions } from '../../auth/[...nextauth]/route'
-
-const prisma = new PrismaClient()
+import { authOptions } from '@/lib/auth'
 
 // GET /api/admin/users - Lister tous les comptes membres du Bureau / Admin
 export async function GET(req: NextRequest) {

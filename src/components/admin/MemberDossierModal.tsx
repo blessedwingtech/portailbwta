@@ -41,6 +41,7 @@ export default function MemberDossierModal({
 
   const expertiseList = parseJson(applicant.expertise)
   const rolesList = parseJson(applicant.roles)
+  const poleInteretsList = parseJson(applicant.poleInterets)
 
   const handlePrint = () => {
     window.print()
@@ -152,7 +153,9 @@ export default function MemberDossierModal({
                 </div>
                 <div className="flex justify-between pt-0.5">
                   <span className="text-slate-500">NIF / CIN / Passeport :</span>
-                  <strong className="text-slate-900 font-mono bg-white px-2 py-0.5 rounded border border-slate-200">{applicant.cinNif}</strong>
+                  <strong className="text-slate-900 font-mono bg-white px-2 py-0.5 rounded border border-slate-200">
+                    {applicant.cinNif || 'Non requis'}
+                  </strong>
                 </div>
               </div>
             </div>
@@ -230,6 +233,20 @@ export default function MemberDossierModal({
                 </div>
               </div>
             </div>
+
+            {/* Pôles d'intérêt */}
+            {poleInteretsList.length > 0 && (
+              <div>
+                <span className="text-xs font-bold text-brand-turquoise uppercase block mb-2">Pôle(s) d&apos;intérêt BWA</span>
+                <div className="flex flex-wrap gap-2">
+                  {poleInteretsList.map((p: string) => (
+                    <span key={p} className="px-3 py-1 bg-teal-50 text-brand-turquoise font-black text-xs rounded-xl border border-teal-200">
+                      ★ {p}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
 
             {/* Domaines d'expertise */}
             <div>

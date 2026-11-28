@@ -1,7 +1,5 @@
 import { NextResponse } from 'next/server'
-import { PrismaClient } from '@prisma/client'
-
-const prisma = new PrismaClient()
+import { prisma } from '@/lib/prisma'
 
 // Cache mémoire simple pour éviter d'inonder la base sur les rechargements (F5) intempestifs
 const visitCache = new Set<string>()

@@ -1,359 +1,474 @@
 import Link from 'next/link'
-import { ArrowRight, CheckCircle2, Target, Users, BookOpen, GraduationCap, Building, ExternalLink, Handshake, Rocket, Laptop, Award } from 'lucide-react'
 import Image from 'next/image'
+import { 
+  Laptop, 
+  Building2, 
+  BookOpen, 
+  Sprout, 
+  Handshake, 
+  ArrowRight, 
+  CheckCircle2, 
+  Target, 
+  Globe, 
+  Award, 
+  ShieldCheck, 
+  Sparkles,
+  Users,
+  Compass,
+  ExternalLink,
+  ChevronRight
+} from 'lucide-react'
 
-export default function Home() {
+export const metadata = {
+  title: "Blessed Wing Association (BWA) | Organisation Pluridisciplinaire en Haïti",
+  description: "Portail associatif de la Blessed Wing Association (BWA). Synergie du Numérique, de la Gouvernance, de l'Éducation et de l'Agro-environnement au service du développement haïtien.",
+}
+
+export default function HomePage() {
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 selection:bg-brand-gold selection:text-white">
-      {/* Hero Section */}
-      <header className="bg-brand-green text-white py-16 sm:py-24 px-4 sm:px-8 lg:px-16 relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-brand-turquoise/15 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-brand-gold/15 rounded-full blur-3xl translate-y-1/2 -translate-x-1/3 pointer-events-none"></div>
+    <div className="min-h-screen bg-white text-slate-900 selection:bg-brand-turquoise selection:text-white">
+      
+      {/* =========================================================================
+          HERO SECTION : Vision Pluridisciplinaire BWA
+          ========================================================================= */}
+      <section className="relative bg-gradient-to-br from-brand-green via-emerald-950 to-slate-950 text-white py-20 sm:py-32 px-4 sm:px-8 lg:px-16 overflow-hidden">
+        
+        {/* Cercles d'ambiance lumineuse */}
+        <div className="absolute top-0 right-0 w-[550px] h-[550px] bg-brand-turquoise/20 rounded-full blur-3xl -translate-y-1/3 translate-x-1/3 pointer-events-none" />
+        <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-brand-gold/15 rounded-full blur-3xl translate-y-1/3 -translate-x-1/3 pointer-events-none" />
+        
+        <div className="max-w-6xl mx-auto relative z-10 text-center space-y-8">
+          
+          {/* Badge officiel */}
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-emerald-200 text-xs sm:text-sm font-semibold tracking-wide">
+            <Globe size={15} className="text-brand-gold animate-pulse" />
+            <span>Association Pluridisciplinaire &bull; Campus AEM, Lajeune, Haïti</span>
+          </div>
 
-        <div className="max-w-6xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-12 sm:gap-16 relative z-10">
-          <div className="w-full lg:w-3/5 space-y-6 text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 rounded-full bg-white/10 border border-emerald-400/30 text-emerald-300 text-xs sm:text-sm font-medium tracking-wide">
-              <span className="w-2 h-2 rounded-full bg-brand-gold animate-pulse"></span>
-              Initiative Associative &amp; Technologique
+          {/* Grand Titre */}
+          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight max-w-4xl mx-auto">
+            Bâtissons l&apos;avenir d&apos;Haïti par la synergie des savoirs.
+          </h1>
+
+          {/* Sous-titre */}
+          <p className="text-base sm:text-xl text-emerald-100/90 max-w-3xl mx-auto leading-relaxed font-normal">
+            La <strong>Blessed Wing Association (BWA)</strong> conjugue l&apos;ingénierie numérique, la gouvernance de projet, les sciences de l&apos;éducation et l&apos;agro-environnement. Ensemble, abattons les barrières financières pour propulser le potentiel de nos communautés.
+          </p>
+
+          {/* Boutons d'Action (CTA) */}
+          <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <Link 
+              href="/rejoindre" 
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-brand-gold hover:bg-amber-400 text-slate-950 font-black text-base sm:text-lg py-4 px-9 rounded-full transition-all shadow-xl hover:shadow-2xl hover:scale-[1.03] active:scale-[0.98]"
+            >
+              <span>Rejoindre l&apos;Association (15 Retenus)</span>
+              <ArrowRight size={20} />
+            </Link>
+
+            <Link 
+              href="/a-propos" 
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-bold text-base py-4 px-8 rounded-full transition-all backdrop-blur-xs"
+            >
+              <Compass size={18} />
+              <span>Découvrir notre mission</span>
+            </Link>
+          </div>
+
+          {/* Grille de 4 Métriques Clés */}
+          <div className="pt-10 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-4xl mx-auto">
+            <div className="bg-white/10 backdrop-blur-md p-4 sm:p-5 rounded-2xl border border-white/10">
+              <span className="block text-2xl sm:text-3xl font-black text-brand-gold">3</span>
+              <span className="text-xs sm:text-sm text-emerald-100 font-medium">Expertises Réunies</span>
             </div>
-            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight sm:leading-tight">
-              Blessed Wing Tech <span className="text-brand-gold-light">Academy</span>
-            </h1>
-            <p className="text-base sm:text-lg lg:text-xl text-emerald-50 font-light italic leading-relaxed">
-              &laquo;&nbsp;Promouvoir le développement numérique dans la communauté haïtienne par des formations d&apos;excellence, la collaboration d&apos;experts et des partenariats stratégiques, sans que l&apos;argent ne soit une barrière.&nbsp;&raquo;
-            </p>
-            <p className="text-sm sm:text-base text-emerald-100/90 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-              BWTA se structure comme un écosystème associatif innovant. Notre conviction est simple : en rassemblant professionnels de la tech, formateurs passionnés et entrepreneurs visionnaires, nous construisons des projets informatiques à long terme tout en démocratisant l&apos;accès au savoir pour tous les talents.
-            </p>
-            <div className="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-              <Link 
-                href="/rejoindre" 
-                className="w-full sm:w-auto text-center inline-flex items-center justify-center gap-2 bg-brand-gold hover:bg-brand-gold-light text-slate-950 font-bold py-3.5 px-8 rounded-full transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
-              >
-                Rejoindre le mouvement
-                <ArrowRight size={20} />
-              </Link>
-              <a 
-                href="#vision" 
-                className="w-full sm:w-auto text-center inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 text-white border border-white/20 font-semibold py-3.5 px-7 rounded-full transition-all backdrop-blur-sm"
-              >
-                Découvrir l&apos;idéologie
-              </a>
+            <div className="bg-white/10 backdrop-blur-md p-4 sm:p-5 rounded-2xl border border-white/10">
+              <span className="block text-2xl sm:text-3xl font-black text-brand-turquoise">5</span>
+              <span className="text-xs sm:text-sm text-emerald-100 font-medium">Pôles d&apos;Action</span>
+            </div>
+            <div className="bg-white/10 backdrop-blur-md p-4 sm:p-5 rounded-2xl border border-white/10">
+              <span className="block text-2xl sm:text-3xl font-black text-brand-gold">15</span>
+              <span className="text-xs sm:text-sm text-emerald-100 font-medium">Membres Fondateurs</span>
+            </div>
+            <div className="bg-white/10 backdrop-blur-md p-4 sm:p-5 rounded-2xl border border-white/10">
+              <span className="block text-2xl sm:text-3xl font-black text-emerald-300">0 Gde</span>
+              <span className="text-xs sm:text-sm text-emerald-100 font-medium">Barrière Financière</span>
             </div>
           </div>
 
-          <div className="w-full sm:w-4/5 lg:w-2/5 flex justify-center">
-            <div className="w-full max-w-md aspect-square bg-emerald-900/80 rounded-3xl border-2 border-brand-turquoise/40 shadow-2xl p-8 flex flex-col items-center justify-center relative overflow-hidden text-center group hover:border-brand-gold/50 transition-all duration-500">
-              <div className="absolute inset-0 opacity-25 bg-[radial-gradient(#10b981_1px,transparent_1px)] [background-size:16px_16px]"></div>
-              <div className="w-24 h-24 rounded-2xl bg-brand-green border border-emerald-700/60 flex items-center justify-center shadow-inner mb-6 text-brand-gold-light group-hover:scale-110 transition-transform duration-300">
-                <GraduationCap size={56} />
-              </div>
-              <h3 className="text-xl font-bold text-white mb-2">Excellence &amp; Inclusion</h3>
-              <p className="text-sm text-emerald-200 leading-relaxed px-4">
-                Une communauté d&apos;experts, de passionnés et d&apos;apprenants réunis pour transformer l&apos;avenir technologique haïtien.
-              </p>
-            </div>
-          </div>
         </div>
-      </header>
+      </section>
 
-      <main className="flex-grow">
-        {/* Piliers de l'idéologie */}
-        <section id="vision" className="py-20 px-4 sm:px-8 lg:px-16 bg-white border-b border-slate-100">
-          <div className="max-w-6xl mx-auto space-y-16">
-            <div className="text-center space-y-4 max-w-3xl mx-auto">
-              <span className="text-xs font-bold uppercase tracking-wider text-brand-gold px-3 py-1 bg-amber-50 rounded-full border border-amber-200">
-                Notre Raison d&apos;Être
-              </span>
-              <h2 className="text-2xl sm:text-4xl font-extrabold text-brand-green tracking-tight">
-                Une vision associative et durable
-              </h2>
-              <p className="text-slate-600 sm:text-lg leading-relaxed">
-                BWTA va au-delà d&apos;une simple académie : c&apos;est une structure communautaire inclusive conçue pour porter le progrès numérique en Haïti en valorisant le savoir-faire, les coopérations stratégiques et l&apos;impact à long terme.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
-              {/* Pilier 1 */}
-              <div className="bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md hover:border-brand-turquoise/50 transition-all flex flex-col justify-between">
-                <div>
-                  <div className="w-12 h-12 bg-teal-100 text-brand-turquoise rounded-xl flex items-center justify-center mb-5 shadow-sm">
-                    <Laptop size={24} />
-                  </div>
-                  <h3 className="text-lg font-bold text-slate-900 mb-3">Atouts &amp; Formations</h3>
-                  <p className="text-slate-600 text-sm leading-relaxed">
-                    Délivrer des formations pointues dans diverses branches de l&apos;informatique et du numérique. Rendre nos jeunes compétents, innovants et opérationnels tant au niveau local qu&apos;international.
-                  </p>
-                </div>
-              </div>
-              
-              {/* Pilier 2 */}
-              <div className="bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md hover:border-brand-gold/50 transition-all flex flex-col justify-between">
-                <div>
-                  <div className="w-12 h-12 bg-amber-100 text-brand-gold rounded-xl flex items-center justify-center mb-5 shadow-sm">
-                    <Award size={24} />
-                  </div>
-                  <h3 className="text-lg font-bold text-slate-900 mb-3">Zéro Barrière Financière</h3>
-                  <p className="text-slate-600 text-sm leading-relaxed">
-                    L&apos;absence de moyens financiers ne doit jamais stopper un candidat brillant ou déterminé. Notre modèle solidaire ouvre les portes du savoir informatique aux esprits talentueux sans discrimination d&apos;argent.
-                  </p>
-                </div>
-              </div>
-
-              {/* Pilier 3 */}
-              <div className="bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md hover:border-brand-green/50 transition-all flex flex-col justify-between">
-                <div>
-                  <div className="w-12 h-12 bg-emerald-100 text-brand-green rounded-xl flex items-center justify-center mb-5 shadow-sm">
-                    <Rocket size={24} />
-                  </div>
-                  <h3 className="text-lg font-bold text-slate-900 mb-3">Collaborations &amp; Projets</h3>
-                  <p className="text-slate-600 text-sm leading-relaxed">
-                    Rassembler formateurs expérimentés, ingénieurs et passionnés de tech autour de collaborations durables. Réaliser des projets informatiques d&apos;envergure à long terme au service d&apos;Haïti et d&apos;ailleurs.
-                  </p>
-                </div>
-              </div>
-
-              {/* Pilier 4 */}
-              <div className="bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md hover:border-indigo-400/50 transition-all flex flex-col justify-between">
-                <div>
-                  <div className="w-12 h-12 bg-indigo-100 text-indigo-700 rounded-xl flex items-center justify-center mb-5 shadow-sm">
-                    <Handshake size={24} />
-                  </div>
-                  <h3 className="text-lg font-bold text-slate-900 mb-3">Partenariats Stratégiques</h3>
-                  <p className="text-slate-600 text-sm leading-relaxed">
-                    S&apos;unir à d&apos;autres entités technologiques, organisations et entreprises pour mutualiser les atouts numériques, partager les ressources et bâtir un pont solide d&apos;innovations techniques.
-                  </p>
-                </div>
-              </div>
-            </div>
+      {/* =========================================================================
+          SECTION 2 : LES 5 PÔLES STRATÉGIQUES D'ACTION
+          ========================================================================= */}
+      <section className="py-20 sm:py-28 px-4 sm:px-8 lg:px-16 bg-slate-50 border-b border-slate-200/80">
+        <div className="max-w-6xl mx-auto space-y-16">
+          
+          <div className="text-center space-y-3 max-w-3xl mx-auto">
+            <span className="text-xs font-bold uppercase tracking-widest text-brand-turquoise bg-teal-50 px-3.5 py-1.5 rounded-full border border-teal-200">
+              Structure &amp; Spécialités
+            </span>
+            <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+              Nos 5 Domaines d&apos;Expertise
+            </h2>
+            <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Une organisation conçue pour articuler compétences pointues et retombées concrètes sur le terrain.
+            </p>
           </div>
-        </section>
 
-        {/* Le Fondateur et l'Écosystème BWT */}
-        <section className="py-20 px-4 sm:px-8 lg:px-16 bg-slate-50">
-          <div className="max-w-6xl mx-auto flex flex-col lg:flex-row items-center sm:items-start gap-12 lg:gap-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             
-            <div className="w-full sm:w-3/4 lg:w-1/3 flex flex-col items-center sm:mx-auto">
-              <div className="w-full max-w-[280px] sm:max-w-[320px] aspect-square rounded-2xl bg-white border-4 border-slate-200/80 shadow-xl overflow-hidden flex flex-col items-center justify-center relative mb-6 group hover:border-brand-turquoise transition-colors">
-                 <Building size={80} className="text-brand-green/20 absolute" />
-                 <div className="relative h-44 w-44 overflow-hidden rounded-full border-4 border-brand-green/10 bg-slate-100 shadow-md"> 
-                   <Image src={'/ba.png'} alt='Bentzky Louis' fill className="object-cover" />
-                 </div>
+            {/* Pôle 1 */}
+            <div className="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-2xs hover:shadow-md hover:border-brand-turquoise/60 transition-all flex flex-col justify-between group">
+              <div className="space-y-4">
+                <div className="w-12 h-12 rounded-2xl bg-teal-50 text-brand-turquoise flex items-center justify-center group-hover:scale-110 transition-transform">
+                  <Laptop size={24} />
+                </div>
+                <span className="text-[11px] font-extrabold uppercase tracking-wider text-brand-turquoise block">Pôle 01</span>
+                <h3 className="text-xl font-black text-slate-900">Numérique &amp; Innovation</h3>
+                <p className="text-slate-600 text-sm leading-relaxed">
+                  Génie logiciel, cloud, cybersécurité, IA et réseaux. Doter les jeunes de compétences techniques de classe mondiale adaptées aux opportunités locales et internationales.
+                </p>
               </div>
-              <h3 className="text-2xl font-extrabold text-slate-900 text-center">Bentzky Louis</h3>
-              <p className="text-brand-green font-semibold text-sm mt-1 text-center">Software Engineer &amp; Fondateur de BWT</p>
+              <div className="pt-6 border-t border-slate-100 mt-6 flex items-center justify-between text-xs font-bold text-brand-green">
+                <span>Réf. Bentzky Louis</span>
+                <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+              </div>
             </div>
 
-            <div className="w-full lg:w-2/3 space-y-6 text-left">
-              <div className="inline-block">
-                <span className="text-xs font-bold uppercase tracking-widest text-brand-turquoise bg-teal-50 px-3 py-1 rounded-full border border-teal-200">
-                  Leadership &amp; Expertise
-                </span>
-                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-brand-green mt-2">
-                  L&apos;élan d&apos;une ingénierie engagée
-                </h2>
+            {/* Pôle 2 */}
+            <div className="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-2xs hover:shadow-md hover:border-brand-gold/60 transition-all flex flex-col justify-between group">
+              <div className="space-y-4">
+                <div className="w-12 h-12 rounded-2xl bg-amber-50 text-brand-gold flex items-center justify-center group-hover:scale-110 transition-transform">
+                  <Building2 size={24} />
+                </div>
+                <span className="text-[11px] font-extrabold uppercase tracking-wider text-brand-gold block">Pôle 02</span>
+                <h3 className="text-xl font-black text-slate-900">Gouvernance, Projets &amp; Recherche</h3>
+                <p className="text-slate-600 text-sm leading-relaxed">
+                  Gestion de projets aux normes internationales, suivi-évaluation (M&amp;E), mobilisation de financements bailleurs et analyse quantitative de données de terrain.
+                </p>
               </div>
-
-              <p className="text-base sm:text-lg text-slate-700 leading-relaxed">
-                Le projet BWTA puise sa force d&apos;exécution dans l&apos;expérience de <strong className="text-slate-900"><a href="https://bentz.bittonik.com" target="_blank" rel="noopener noreferrer" className="underline decoration-brand-gold underline-offset-4 hover:text-brand-green transition-colors">Bentzky Louis</a></strong>, ingénieur en informatique (Licencié), développeur Full-Stack, administrateur système et formateur.
-                <br /><br />
-                Avec plus de <strong className="text-slate-900">5 années d&apos;expérience opérationnelle</strong> dans l&apos;industrie tech, il dirige l&apos;écosystème <a href="https://bwt.bittonik.com" target="_blank" rel="noopener noreferrer" className="text-brand-green font-bold hover:underline">Blessed Wing Technology (BWT)</a>, créateur d&apos;infrastructures numériques et plateformes logicielles reconnues&nbsp;:
-              </p>
-
-              <div className="flex flex-wrap items-center gap-2 sm:gap-3 py-2">
-                <a className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-white border border-slate-200 text-xs sm:text-sm font-bold text-slate-800 hover:border-brand-turquoise hover:text-brand-green transition-all shadow-2xs" href="https://www.bittonik.com" target="_blank" rel="noopener noreferrer">BitTonik <ExternalLink size={14} className="text-slate-400" /></a>
-                <a className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-white border border-slate-200 text-xs sm:text-sm font-bold text-slate-800 hover:border-brand-turquoise hover:text-brand-green transition-all shadow-2xs" href="https://shop.bittonik.com" target="_blank" rel="noopener noreferrer">ShopTonik <ExternalLink size={14} className="text-slate-400" /></a>
-                <a className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-white border border-slate-200 text-xs sm:text-sm font-bold text-slate-800 hover:border-brand-turquoise hover:text-brand-green transition-all shadow-2xs" href="https://press.bittonik.com" target="_blank" rel="noopener noreferrer">PressTonik <ExternalLink size={14} className="text-slate-400" /></a>
-                <a className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-white border border-slate-200 text-xs sm:text-sm font-bold text-slate-800 hover:border-brand-turquoise hover:text-brand-green transition-all shadow-2xs" href="https://memo.bittonik.com" target="_blank" rel="noopener noreferrer">MemoTonik <ExternalLink size={14} className="text-slate-400" /></a>
-                <span className="px-3 py-1 text-xs font-semibold text-slate-500 bg-slate-200/70 rounded-md">+ Solutions Cloud &amp; Cyber</span>
+              <div className="pt-6 border-t border-slate-100 mt-6 flex items-center justify-between text-xs font-bold text-brand-green">
+                <span>Réf. Luxene Joseph, M. Sc.</span>
+                <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
               </div>
-              
-              <div className="bg-white p-6 sm:p-8 rounded-2xl shadow-xs border border-slate-200 space-y-4">
-                <h4 className="font-bold text-slate-900 text-base sm:text-lg">Un gage de rigueur technique pour l&apos;Académie :</h4>
-                <ul className="space-y-3 sm:space-y-4 text-slate-600 text-sm sm:text-base">
-                  <li className="flex items-start gap-3">
-                    <CheckCircle2 className="text-brand-green shrink-0 mt-0.5" size={20} />
-                    <span><strong className="text-slate-900">Production d&apos;impact :</strong> Plus de 50 projets informatiques majeurs déployés (ingénierie logicielle, services réseau, cybersécurité, design) par l&apos;entité BWT.</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <CheckCircle2 className="text-brand-green shrink-0 mt-0.5" size={20} />
-                    <span><strong className="text-slate-900">Pédagogie éprouvée :</strong> Encadrement et formation pratique de nombreux apprenants aux métiers d&apos;avenir de la technologie et de l&apos;informatique.</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <CheckCircle2 className="text-brand-green shrink-0 mt-0.5" size={20} />
-                    <span><strong className="text-slate-900">Infrastructures modernes :</strong> Mobilisation des outils professionnels de BWT pour offrir un environnement d&apos;apprentissage et de collaboration de haut niveau.</span>
-                  </li>
-                </ul>
-              </div>
+            </div>
 
-              <div className="pt-2">
-                <a 
-                  href="https://bentz.bittonik.com" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-brand-gold hover:text-brand-green font-bold text-base sm:text-lg transition-colors group"
-                >
-                  Découvrir son portfolio et ses réalisations officielles 
-                  <ExternalLink size={18} className="group-hover:translate-x-1 transition-transform" />
+            {/* Pôle 3 */}
+            <div className="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-2xs hover:shadow-md hover:border-brand-green/60 transition-all flex flex-col justify-between group">
+              <div className="space-y-4">
+                <div className="w-12 h-12 rounded-2xl bg-emerald-50 text-brand-green flex items-center justify-center group-hover:scale-110 transition-transform">
+                  <BookOpen size={24} />
+                </div>
+                <span className="text-[11px] font-extrabold uppercase tracking-wider text-brand-green block">Pôle 03</span>
+                <h3 className="text-xl font-black text-slate-900">Éducation &amp; Pédagogie</h3>
+                <p className="text-slate-600 text-sm leading-relaxed">
+                  Sciences de l&apos;éducation, formation des formateurs, gestion d&apos;établissements scolaires et méthodes d&apos;apprentissage actif sans barrière financière.
+                </p>
+              </div>
+              <div className="pt-6 border-t border-slate-100 mt-6 flex items-center justify-between text-xs font-bold text-brand-green">
+                <span>Réf. Carlhff Julsaint</span>
+                <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+              </div>
+            </div>
+
+            {/* Pôle 4 */}
+            <div className="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-2xs hover:shadow-md hover:border-emerald-400 transition-all flex flex-col justify-between group">
+              <div className="space-y-4">
+                <div className="w-12 h-12 rounded-2xl bg-green-50 text-emerald-700 flex items-center justify-center group-hover:scale-110 transition-transform">
+                  <Sprout size={24} />
+                </div>
+                <span className="text-[11px] font-extrabold uppercase tracking-wider text-emerald-700 block">Pôle 04</span>
+                <h3 className="text-xl font-black text-slate-900">Agro-Environnement &amp; Climat</h3>
+                <p className="text-slate-600 text-sm leading-relaxed">
+                  Agriculture durable, jardins améliorés, gestion des bassins versants, pépinières, zootechnie et renforcement de la sécurité alimentaire locale.
+                </p>
+              </div>
+              <div className="pt-6 border-t border-slate-100 mt-6 flex items-center justify-between text-xs font-bold text-brand-green">
+                <span>Réf. Carlhff Julsaint &amp; Experts</span>
+                <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+              </div>
+            </div>
+
+            {/* Pôle 5 */}
+            <div className="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-2xs hover:shadow-md hover:border-indigo-400 transition-all flex flex-col justify-between group md:col-span-2 lg:col-span-2">
+              <div className="space-y-4">
+                <div className="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-700 flex items-center justify-center group-hover:scale-110 transition-transform">
+                  <Handshake size={24} />
+                </div>
+                <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-700 block">Pôle 05</span>
+                <h3 className="text-xl font-black text-slate-900">Développement Communautaire &amp; Droits</h3>
+                <p className="text-slate-600 text-sm leading-relaxed max-w-2xl">
+                  Mobilisation citoyenne des jeunes, entrepreneuriat social, accompagnement juridique et renforcement du tissu associatif dans le Nord, le Centre et avec la diaspora.
+                </p>
+              </div>
+              <div className="pt-6 border-t border-slate-100 mt-6 flex items-center justify-between text-xs font-bold text-brand-green">
+                <span>Direction Collégiale BWA</span>
+                <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+              </div>
+            </div>
+
+          </div>
+
+          <div className="text-center">
+            <Link 
+              href="/poles" 
+              className="inline-flex items-center gap-2 text-sm sm:text-base font-extrabold text-brand-green hover:text-brand-turquoise transition-colors"
+            >
+              <span>Découvrir le programme complet de chaque pôle</span>
+              <ChevronRight size={18} />
+            </Link>
+          </div>
+
+        </div>
+      </section>
+
+      {/* =========================================================================
+          SECTION 3 : L'ÉQUIPE FONDATRICE (DIRECTION COLLÉGIALE)
+          ========================================================================= */}
+      <section className="py-20 sm:py-28 px-4 sm:px-8 lg:px-16 bg-white">
+        <div className="max-w-6xl mx-auto space-y-16">
+          
+          <div className="text-center space-y-3 max-w-3xl mx-auto">
+            <span className="text-xs font-bold uppercase tracking-widest text-brand-green bg-emerald-50 px-3.5 py-1.5 rounded-full border border-emerald-200">
+              Direction &amp; Gouvernance
+            </span>
+            <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+              Une Équipe Fondatrice Complémentaire
+            </h2>
+            <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+              La force de BWA repose sur l&apos;alliance de professionnels confirmés alliant rigueur académique, expérience de terrain et engagement communautaire.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            {/* Profil 1 : Bentzky Louis */}
+            <div className="bg-slate-50 rounded-3xl p-7 border border-slate-200/90 hover:border-brand-turquoise/60 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between text-center sm:text-left">
+              <div className="space-y-4">
+                <div className="relative w-24 h-24 rounded-2xl overflow-hidden mx-auto sm:mx-0 border-3 border-emerald-500/20 shadow-md">
+                  <Image src="/ba.png" alt="Bentzky Louis" fill className="object-cover" />
+                </div>
+                <div>
+                  <span className="text-[11px] font-black uppercase tracking-wider text-brand-turquoise bg-teal-50 px-2.5 py-1 rounded-md">
+                    Numérique &amp; Innovation
+                  </span>
+                  <h3 className="text-xl font-black text-slate-900 mt-2">Bentzky Louis</h3>
+                  <p className="text-xs font-bold text-brand-green">Ingénieur en Informatique &bull; Fondateur BWT</p>
+                </div>
+                <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                  Développeur Full-Stack, administrateur systèmes Linux et formateur. Plus de 5 ans d&apos;expertise dans la création d&apos;infrastructures logicielles et l&apos;encadrement d&apos;apprenants.
+                </p>
+              </div>
+              <div className="pt-6 border-t border-slate-200/70 mt-6 flex items-center justify-between text-xs">
+                <a href="mailto:bentz@bittonik.com" className="text-slate-500 hover:text-brand-green font-semibold">
+                  bentz@bittonik.com
+                </a>
+                <a href="https://bentz.bittonik.com" target="_blank" rel="noopener noreferrer" className="text-brand-gold hover:underline flex items-center gap-1 font-bold">
+                  Portfolio <ExternalLink size={11} />
                 </a>
               </div>
             </div>
 
-          </div>
-        </section>
-
-        {/* Feuille de route */}
-        <section className="py-20 px-4 sm:px-8 lg:px-16 bg-white border-t border-slate-200/80">
-          <div className="max-w-6xl mx-auto space-y-12">
-            <div className="text-center space-y-3 max-w-2xl mx-auto">
-              <h2 className="text-2xl sm:text-4xl font-extrabold text-brand-green">Notre Feuille de Route</h2>
-              <p className="text-slate-600 text-sm sm:text-base">
-                Les étapes stratégiques du déploiement de Blessed Wing Tech Academy, d&apos;une initiative fondatrice à un laboratoire technologique de pointe.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
-              {/* Phase 1 */}
-              <div className="relative p-6 rounded-xl border border-slate-200 border-l-4 border-l-brand-turquoise bg-slate-50 shadow-2xs hover:shadow-md transition-shadow">
-                <div className="flex items-center justify-between mb-2">
-                  <span className="text-xs font-bold text-brand-turquoise uppercase tracking-wider">Phase 01</span>
+            {/* Profil 2 : Luxene Joseph */}
+            <div className="bg-slate-50 rounded-3xl p-7 border border-slate-200/90 hover:border-brand-gold/60 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between text-center sm:text-left">
+              <div className="space-y-4">
+                <div className="w-24 h-24 rounded-2xl bg-brand-turquoise text-white font-black text-3xl flex items-center justify-center mx-auto sm:mx-0 shadow-md border-3 border-white">
+                  LJ
                 </div>
-                <h4 className="text-base sm:text-lg font-bold text-slate-900 mb-2">Recrutement &amp; Alliances</h4>
-                <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                  Rassembler les professionnels, formateurs, passionnés de tech et entrepreneurs désireux de rejoindre l&apos;équipe fondatrice et de structurer l&apos;association.
-                </p>
-              </div>
-
-              {/* Phase 2 */}
-              <div className="relative p-6 rounded-xl border border-slate-200 border-l-4 border-l-brand-gold bg-slate-50 shadow-2xs hover:shadow-md transition-shadow">
-                <div className="flex items-center justify-between mb-2">
-                  <span className="text-xs font-bold text-brand-gold uppercase tracking-wider">Phase 02</span>
-                </div>
-                <h4 className="text-base sm:text-lg font-bold text-slate-900 mb-2">Consolidation &amp; Entités</h4>
-                <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                  Officialisation légale de la structure associative et scellage des partenariats techniques avec d&apos;autres entités afin de démultiplier les ressources numériques.
-                </p>
-              </div>
-
-              {/* Phase 3 */}
-              <div className="relative p-6 rounded-xl border border-slate-200 border-l-4 border-l-amber-500 bg-slate-50 shadow-2xs hover:shadow-md transition-shadow">
-                <div className="flex items-center justify-between mb-2">
-                  <span className="text-xs font-bold text-amber-500 uppercase tracking-wider">Phase 03</span>
-                </div>
-                <h4 className="text-base sm:text-lg font-bold text-slate-900 mb-2">Lactivation Pédagogique</h4>
-                <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                  Lancement officiel des premières cohortes et parcours de formation (technique informatique, bureautique, anglais), en appliquant notre principe de parité financière.
-                </p>
-              </div>
-
-              {/* Phase 4 */}
-              <div className="relative p-6 rounded-xl border border-slate-200 border-l-4 border-l-brand-green bg-slate-50 shadow-2xs hover:shadow-md transition-shadow">
-                <div className="flex items-center justify-between mb-2">
-                  <span className="text-xs font-bold text-brand-green uppercase tracking-wider">Phase 04</span>
-                </div>
-                <h4 className="text-base sm:text-lg font-bold text-slate-900 mb-2">Pôle &amp; Innovation IA</h4>
-                <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                  Déploiement d&apos;un véritable centre de recherche technologique : intelligence artificielle, développement de solutions d&apos;impact et opportunités d&apos;outsourcing.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* CTA et Avertissement */}
-        <section className="py-20 sm:py-28 px-4 sm:px-8 lg:px-16 bg-slate-900 text-white relative overflow-hidden">
-          <div className="absolute top-1/2 right-0 w-[500px] h-[500px] bg-brand-green/25 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
-          <div className="absolute bottom-0 left-1/3 w-96 h-96 bg-brand-turquoise/15 rounded-full blur-3xl pointer-events-none"></div>
-          
-          <div className="max-w-4xl mx-auto text-center space-y-12 relative z-10">
-            <div className="space-y-4">
-              <span className="text-xs sm:text-sm font-bold uppercase tracking-widest text-brand-gold">Appel Aux Forces Vives</span>
-              <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight">Rejoignez l&apos;Idéologie BWTA</h2>
-              <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
-                Nous invitons tous ceux qui se reconnaissent dans notre mission à s&apos;engager : <strong className="text-white">professionnels du numérique</strong>, <strong className="text-white">formateurs experts</strong>, 
-                <strong className="text-white"> passionnés d&apos;informatique</strong> et <strong className="text-white">entrepreneurs</strong>. En joignant nos forces et en nouant des partenariats stratégiques, nous bâtirons bien plus qu&apos;une école : un véritable moteur de développement technologique.
-              </p>
-            </div>
-            
-            <div className="bg-slate-800/80 backdrop-blur-md border border-slate-700 rounded-3xl p-6 sm:p-10 max-w-2xl mx-auto shadow-2xl text-left">
-              <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-slate-700/80 pb-6 mb-6">
                 <div>
-                  <h3 className="text-xl sm:text-2xl font-bold text-brand-gold-light flex items-center gap-2.5">
-                    <Target className="text-brand-gold shrink-0" size={26} /> 
-                    <span>Candidature Fondatrice</span>
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-400 mt-1">
-                    Pour intégrer le noyau fondateur et concevoir les futurs programmes de l&apos;association.
-                  </p>
+                  <span className="text-[11px] font-black uppercase tracking-wider text-brand-gold bg-amber-50 px-2.5 py-1 rounded-md">
+                    Gouvernance &amp; Projets
+                  </span>
+                  <h3 className="text-xl font-black text-slate-900 mt-2">Luxene Joseph, M. Sc.</h3>
+                  <p className="text-xs font-bold text-brand-green">Expert Gestion de Projet &bull; Consultant</p>
                 </div>
-                <span className="px-3 py-1.5 rounded-full bg-brand-green/30 border border-emerald-500/40 text-emerald-300 font-extrabold text-xs shrink-0">
-                  Sélection : 15 Retenus
-                </span>
+                <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                  Professeur-chercheur et consultant cumulant plus de 10 ans d&apos;expérience auprès des bailleurs (BID, BM, GIZ, AECID) et spécialiste du suivi-évaluation et de l&apos;ingénierie sociale.
+                </p>
               </div>
-
-              <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
-                Pour garantir l&apos;excellence opérationnelle de notre lancement, ce premier appel sélectionnera <strong className="text-white bg-brand-gold/30 px-1.5 py-0.5 rounded">15 membres fondateurs</strong>. Les autres postulants resteront enregistrés en priorité pour les étapes suivantes d&apos;adhésion générale et la participation à nos projets.
-              </p>
-              
-              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-slate-300 text-xs sm:text-sm">
-                <li className="flex items-center gap-2.5 bg-slate-900/50 p-3 rounded-xl border border-slate-800/80">
-                  <CheckCircle2 className="text-brand-turquoise shrink-0" size={18} /> 
-                  <span>Partage de l&apos;idéologie solidaire</span>
-                </li>
-                <li className="flex items-center gap-2.5 bg-slate-900/50 p-3 rounded-xl border border-slate-800/80">
-                  <CheckCircle2 className="text-brand-turquoise shrink-0" size={18} /> 
-                  <span>Volonté de transmission ou d&apos;impact</span>
-                </li>
-                <li className="flex items-center gap-2.5 bg-slate-900/50 p-3 rounded-xl border border-slate-800/80">
-                  <CheckCircle2 className="text-brand-turquoise shrink-0" size={18} /> 
-                  <span>Ouverture aux synergies &amp; partenariats</span>
-                </li>
-                <li className="flex items-center gap-2.5 bg-slate-900/50 p-3 rounded-xl border border-slate-800/80">
-                  <CheckCircle2 className="text-brand-turquoise shrink-0" size={18} /> 
-                  <span>Vision technologique à long terme</span>
-                </li>
-              </ul>
+              <div className="pt-6 border-t border-slate-200/70 mt-6 flex items-center justify-between text-xs">
+                <a href="mailto:profluxene@gmail.com" className="text-slate-500 hover:text-brand-green font-semibold">
+                  profluxene@gmail.com
+                </a>
+                <a href="https://www.linkedin.com/in/luxene-joseph-msc/" target="_blank" rel="noopener noreferrer" className="text-brand-gold hover:underline flex items-center gap-1 font-bold">
+                  LinkedIn <ExternalLink size={11} />
+                </a>
+              </div>
             </div>
 
-            <div className="pt-4 flex justify-center">
-              <Link 
-                href="/rejoindre" 
-                className="w-full sm:w-auto text-center inline-flex items-center justify-center gap-3 bg-brand-gold hover:bg-brand-gold-light text-slate-950 font-extrabold text-lg sm:text-xl py-4 px-10 rounded-full transition-all shadow-xl hover:shadow-2xl hover:scale-[1.02] active:scale-[0.98]"
-              >
-                Postuler dès maintenant
-                <ArrowRight size={24} />
-              </Link>
+            {/* Profil 3 : Carlhff Julsaint */}
+            <div className="bg-slate-50 rounded-3xl p-7 border border-slate-200/90 hover:border-brand-green/60 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between text-center sm:text-left">
+              <div className="space-y-4">
+                <div className="w-24 h-24 rounded-2xl bg-brand-gold text-slate-950 font-black text-3xl flex items-center justify-center mx-auto sm:mx-0 shadow-md border-3 border-white">
+                  CJ
+                </div>
+                <div>
+                  <span className="text-[11px] font-black uppercase tracking-wider text-brand-green bg-emerald-50 px-2.5 py-1 rounded-md">
+                    Éducation &amp; Agro
+                  </span>
+                  <h3 className="text-xl font-black text-slate-900 mt-2">Carlhff V.G.L. Julsaint</h3>
+                  <p className="text-xs font-bold text-brand-green">Sciences de l&apos;Éducation &bull; Agronome</p>
+                </div>
+                <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                  Fondateur d&apos;établissements scolaires (GCNM, Sigmund Freud), Secrétaire Adjoint UCPEC et spécialiste en agriculture durable (IFDD/Senghor, FAUCNH) avec un fort ancrage à Hinche.
+                </p>
+              </div>
+              <div className="pt-6 border-t border-slate-200/70 mt-6 flex items-center justify-between text-xs">
+                <a href="mailto:carlhff@bwa.ht" className="text-slate-500 hover:text-brand-green font-semibold">
+                  carlhff@bwa.ht
+                </a>
+                <span className="text-slate-400 font-semibold">+509 3355 0929</span>
+              </div>
             </div>
-          </div>
-        </section>
-      </main>
 
-      {/* Footer */}
-      <footer className="bg-slate-950 text-slate-400 py-12 px-4 sm:px-8 text-center border-t border-slate-900">
-        <div className="max-w-5xl mx-auto space-y-6">
-          <div className="space-y-1">
-            <h4 className="text-xl font-bold text-white tracking-tight">Blessed Wing Tech Academy <small className="text-xs text-brand-turquoise uppercase ml-2 font-semibold">BWTA</small></h4>
-            <p className="text-sm text-slate-400 font-medium">(local Campus AEM) Lajeune, Département du Nord, Haïti &bull; Initiative associative sous l&apos;égide de BWT</p>
           </div>
-          <div className="flex flex-wrap items-center justify-center gap-y-2 gap-x-6 text-xs sm:text-sm font-medium pt-2">
-            <a href="mailto:contact@bittonik.com" className="hover:text-brand-turquoise transition-colors">contact@bittonik.com</a>
-            <span className="text-slate-700 hidden sm:inline">&bull;</span>
-            <span className="text-slate-400">+509 4057 6045 &nbsp;|&nbsp; +509 4836 5101</span>
-            <span className="text-slate-700 hidden sm:inline">&bull;</span>
-            <a href="https://bwt.bittonik.com" target="_blank" rel="noopener noreferrer" className="hover:text-brand-gold transition-colors">bwt.bittonik.com</a>
-            <span className="text-slate-700 hidden sm:inline">&bull;</span>
-            <Link href="/admin/login" className="inline-flex items-center gap-1 text-emerald-400 hover:text-brand-gold transition-colors font-bold">
-              <span>🔐 Espace Bureau &amp; Connexion</span>
+
+          <div className="text-center">
+            <Link 
+              href="/equipe" 
+              className="inline-flex items-center gap-2 text-sm sm:text-base font-extrabold text-brand-green hover:text-brand-turquoise transition-colors"
+            >
+              <span>Consulter les biographies complètes et diplômes</span>
+              <ChevronRight size={18} />
             </Link>
           </div>
-          <div className="pt-8 text-xs text-slate-600 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-2">
-            <span>&copy; {new Date().getFullYear()} BWT - Blessed Wing Technology &amp; BWTA. Tous droits réservés.</span>
-            <Link href="/admin/login" className="text-[11px] text-slate-500 hover:text-emerald-400 transition-colors">
-              Accès Membres du Conseil &amp; Secrétariat &rarr;
-            </Link>
-          </div>
+
         </div>
-      </footer>
+      </section>
+
+      {/* =========================================================================
+          SECTION 4 : FEUILLE DE ROUTE STRATÉGIQUE (AVEC COQUILLE CORRIGÉE)
+          ========================================================================= */}
+      <section className="py-20 sm:py-28 px-4 sm:px-8 lg:px-16 bg-slate-50 border-t border-slate-200/80">
+        <div className="max-w-6xl mx-auto space-y-16">
+          
+          <div className="text-center space-y-3 max-w-2xl mx-auto">
+            <h2 className="text-3xl sm:text-4xl font-black text-brand-green tracking-tight">
+              Notre Feuille de Route
+            </h2>
+            <p className="text-slate-600 text-sm sm:text-base">
+              Les étapes méthodiques du déploiement de la Blessed Wing Association vers un impact territorial durable.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+            
+            {/* Phase 01 */}
+            <div className="relative p-7 rounded-2xl border border-slate-200 border-l-4 border-l-brand-turquoise bg-white shadow-2xs hover:shadow-md transition-shadow space-y-3">
+              <span className="text-xs font-black text-brand-turquoise uppercase tracking-wider">Phase 01</span>
+              <h4 className="text-lg font-black text-slate-900">Appel aux Fondateurs</h4>
+              <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                Recruter les 15 membres fondateurs à travers le pays et la diaspora pour structurer les comités exécutifs des 5 pôles.
+              </p>
+            </div>
+
+            {/* Phase 02 */}
+            <div className="relative p-7 rounded-2xl border border-slate-200 border-l-4 border-l-brand-gold bg-white shadow-2xs hover:shadow-md transition-shadow space-y-3">
+              <span className="text-xs font-black text-brand-gold uppercase tracking-wider">Phase 02</span>
+              <h4 className="text-lg font-black text-slate-900">Structuration Légale</h4>
+              <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                Consolidation des statuts associatifs, homologation administrative et signature des premières conventions partenariales.
+              </p>
+            </div>
+
+            {/* Phase 03 - Coquille corrigée : L'activation */}
+            <div className="relative p-7 rounded-2xl border border-slate-200 border-l-4 border-l-amber-500 bg-white shadow-2xs hover:shadow-md transition-shadow space-y-3">
+              <span className="text-xs font-black text-amber-500 uppercase tracking-wider">Phase 03</span>
+              <h4 className="text-lg font-black text-slate-900">L&apos;activation Pédagogique</h4>
+              <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                Lancement des premières cohortes de formation (tech, gestion, agro) sans barrière financière sur le Campus AEM de Lajeune.
+              </p>
+            </div>
+
+            {/* Phase 04 */}
+            <div className="relative p-7 rounded-2xl border border-slate-200 border-l-4 border-l-brand-green bg-white shadow-2xs hover:shadow-md transition-shadow space-y-3">
+              <span className="text-xs font-black text-brand-green uppercase tracking-wider">Phase 04</span>
+              <h4 className="text-lg font-black text-slate-900">Laboratoire &amp; Rayonnement</h4>
+              <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                Déploiement d&apos;un centre de recherche appliquée (IA, résilience climatique, gouvernance locale) et essaimage vers d&apos;autres communes.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      {/* =========================================================================
+          SECTION 5 : GRAND APPEL AUX FORCES VIVES (15 RETENUS)
+          ========================================================================= */}
+      <section className="py-20 sm:py-28 px-4 sm:px-8 lg:px-16 bg-slate-950 text-white relative overflow-hidden">
+        
+        <div className="absolute top-1/2 right-0 w-[500px] h-[500px] bg-brand-green/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none" />
+        <div className="absolute bottom-0 left-1/3 w-96 h-96 bg-brand-turquoise/15 rounded-full blur-3xl pointer-events-none" />
+
+        <div className="max-w-4xl mx-auto text-center space-y-12 relative z-10">
+          
+          <div className="space-y-4">
+            <span className="text-xs sm:text-sm font-black uppercase tracking-widest text-brand-gold bg-amber-400/10 px-4 py-1.5 rounded-full border border-amber-400/20">
+              Appel aux Forces Vives d&apos;Haïti
+            </span>
+            <h2 className="text-3xl sm:text-5xl font-black tracking-tight">
+              Rejoignez le Noyau Fondateur BWA
+            </h2>
+            <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
+              Vous êtes <strong>ingénieur</strong>, <strong>gestionnaire de projet</strong>, <strong>enseignant</strong>, <strong>agronome</strong>, <strong>juriste</strong> ou <strong>entrepreneur social</strong> ? Vos compétences peuvent transformer concrètement des trajectoires de vie.
+            </p>
+          </div>
+
+          <div className="bg-slate-900/90 backdrop-blur-md border border-slate-800 rounded-3xl p-6 sm:p-10 max-w-2xl mx-auto shadow-2xl text-left space-y-6">
+            <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-slate-800 pb-5">
+              <div>
+                <h3 className="text-xl font-bold text-brand-gold flex items-center gap-2">
+                  <Target size={22} className="text-brand-gold" />
+                  <span>Candidature Membre Fondateur</span>
+                </h3>
+                <p className="text-xs text-slate-400 mt-1">
+                  Sélection pour concevoir et animer les programmes de l&apos;association.
+                </p>
+              </div>
+              <span className="px-3.5 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-500/30 text-emerald-300 font-black text-xs shrink-0">
+                15 Places Retenues
+              </span>
+            </div>
+
+            <p className="text-slate-300 text-sm leading-relaxed">
+              Ce premier appel sélectionnera <strong>15 membres fondateurs</strong> répartis entre nos 5 pôles. Les autres postulants resteront inscrits en priorité pour les cohortes d&apos;adhésion générale et la participation aux projets.
+            </p>
+
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-slate-300">
+              <li className="flex items-center gap-2.5 bg-slate-950/60 p-3 rounded-xl border border-slate-800/80">
+                <CheckCircle2 size={16} className="text-brand-turquoise shrink-0" />
+                <span>Partage des idéaux solidaires</span>
+              </li>
+              <li className="flex items-center gap-2.5 bg-slate-950/60 p-3 rounded-xl border border-slate-800/80">
+                <CheckCircle2 size={16} className="text-brand-turquoise shrink-0" />
+                <span>Volonté d&apos;impact communautaire</span>
+              </li>
+              <li className="flex items-center gap-2.5 bg-slate-950/60 p-3 rounded-xl border border-slate-800/80">
+                <CheckCircle2 size={16} className="text-brand-turquoise shrink-0" />
+                <span>Ouverture aux synergies interdisciplinaires</span>
+              </li>
+              <li className="flex items-center gap-2.5 bg-slate-950/60 p-3 rounded-xl border border-slate-800/80">
+                <CheckCircle2 size={16} className="text-brand-turquoise shrink-0" />
+                <span>Vision à long terme pour Haïti</span>
+              </li>
+            </ul>
+          </div>
+
+          <div className="pt-4 flex justify-center">
+            <Link 
+              href="/rejoindre" 
+              className="w-full sm:w-auto text-center inline-flex items-center justify-center gap-3 bg-brand-gold hover:bg-amber-400 text-slate-950 font-black text-lg sm:text-xl py-4 px-10 rounded-full transition-all shadow-xl hover:shadow-2xl hover:scale-[1.02] active:scale-[0.98]"
+            >
+              <span>Déposer ma Candidature</span>
+              <ArrowRight size={22} />
+            </Link>
+          </div>
+
+        </div>
+      </section>
+
     </div>
   )
 }

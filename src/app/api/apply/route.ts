@@ -1,9 +1,7 @@
 import { NextResponse } from 'next/server'
-import { PrismaClient } from '@prisma/client'
+import { prisma } from '@/lib/prisma'
 import { applicationSchema } from '@/lib/schemas'
 import { uploadFile } from '@/lib/storage'
-
-const prisma = new PrismaClient()
 
 // Limite maximale de fichier (5 Mo en octets)
 const MAX_FILE_SIZE = 5 * 1024 * 1024
@@ -49,6 +47,16 @@ export async function POST(req: Request) {
 
     const data = validation.data
 
+    // Vérification anti-doublon d'email
+    const existing = await prisma.applicant.findFirst({
+      where: { email: data.email.toLowerCase().trim() }
+    })
+    if (existing) {
+      return NextResponse.json({
+        error: 'Une candidature avec cette adresse email a déjà été enregistrée. Pour modifier votre dossier, veuillez contacter le secrétariat.'
+      }, { status: 409 })
+    }
+
     // 1. Validation de la taille maximale des fichiers (5 Mo)
     const cvFile = formData.get('cv') as File | null
     const photoFile = formData.get('photo') as File | null
@@ -88,9 +96,11 @@ export async function POST(req: Request) {
         birthDate: new Date(data.birthDate),
         gender: data.gender,
         nationality: data.nationality,
-        cinNif: data.cinNif,
+        cinNif: data.cinNif || null,
         phone: data.phone,
-        email: data.email,
+        email: data.email.toLowerCase().trim(),
+        poleInterets: JSON.stringify(data.poleInterets || []),
+        langues: data.langues ? JSON.stringify(data.langues) : null,
         department: data.department,
         commune: data.commune,
         section: data.section,
@@ -105,6 +115,8 @@ export async function POST(req: Request) {
         roles: JSON.stringify(data.roles),
         motivation: data.motivation,
         availability: data.availability,
+        consentedAt: data.consentedAt ? new Date(data.consentedAt) : new Date(),
+        consentVersion: data.consentVersion || '2026-11-v1',
         educations: {
           create: data.educations
         },

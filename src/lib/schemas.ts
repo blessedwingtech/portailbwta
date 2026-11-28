@@ -12,9 +12,18 @@ export const applicationSchema = z.object({
   birthDate: z.string().refine((val) => !isNaN(Date.parse(val)), { message: "Date de naissance invalide" }),
   gender: z.string().min(1, "Le sexe est requis"),
   nationality: z.string().min(2, "La nationalité est requise"),
-  cinNif: z.string().min(4, "Le numéro CIN/NIF est requis"),
+  cinNif: z.string().optional(),
   phone: z.string().min(8, "Le numéro de téléphone est requis"),
   email: z.string().email("Adresse email invalide"),
+  
+  // Pôles & Langues
+  poleInterets: z.array(z.string()).min(1, "Sélectionnez au moins un pôle d'intérêt"),
+  langues: z.array(
+    z.object({
+      langue: z.string(),
+      niveau: z.string(),
+    })
+  ).optional(),
   
   department: z.string().min(2, "Le département est requis"),
   commune: z.string().min(2, "La commune est requise"),
@@ -68,6 +77,8 @@ export const applicationSchema = z.object({
   certifyExact: z.literal(true, {
     message: "Vous devez certifier l'exactitude de ces informations",
   }),
+  consentedAt: z.string().optional(),
+  consentVersion: z.string().optional(),
 })
 
 export type ApplicationFormData = z.infer<typeof applicationSchema>

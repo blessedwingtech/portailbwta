@@ -1,21 +1,23 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import VisitorTracker from "@/components/VisitorTracker";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://bwta.bittonik.com"),
   title: {
-    default: "Portail BWTA | Blessed Wing Tech Academy - Innovation & Leadership",
-    template: "%s | BWTA"
+    default: "Blessed Wing Association (BWA) | Organisation Pluridisciplinaire en Haïti",
+    template: "%s | BWA"
   },
-  description: "Portail associatif officiel de la Blessed Wing Tech Academy (BWTA) située au (local Campus AEM) Lajeune, Département du Nord, Haïti. Académie d'excellence technologique, développement communautaire et leadership d'avenir.",
-  keywords: ["BWTA", "Blessed Wing Tech Academy", "Campus AEM", "Lajeune", "Département du Nord", "Haïti", "Académie Technologie", "Innovation", "Formation", "Communauté", "Tech"],
-  authors: [{ name: "Bureau Exécutif BWTA", url: "https://bwta.bittonik.com" }],
+  description: "Portail officiel de la Blessed Wing Association (BWA), basée au Campus AEM, Lajeune, Département du Nord, Haïti. Une convergence d'expertises en numérique, gouvernance, éducation, agro-environnement et développement communautaire.",
+  keywords: ["BWA", "Blessed Wing Association", "Campus AEM", "Lajeune", "Nord", "Hinche", "Haïti", "Gouvernance", "Numérique", "Éducation", "Agronomie", "Développement Durable"],
+  authors: [{ name: "Conseil Exécutif BWA", url: "https://bwta.bittonik.com" }],
   openGraph: {
-    title: "Blessed Wing Tech Academy (BWTA) | Excellence & Innovation",
-    description: "Rejoignez l'académie de référence située au (local Campus AEM) Lajeune, Département du Nord, Haïti. Formation d'élite, recherche et engagement communautaire.",
+    title: "Blessed Wing Association (BWA) | Alliance & Développement Durable",
+    description: "Organisation pluridisciplinaire haïtienne : Numérique, Gouvernance, Éducation, Agro-environnement et Développement communautaire.",
     url: "https://bwta.bittonik.com",
-    siteName: "Portail BWTA",
+    siteName: "Portail BWA",
     locale: "fr_HT",
     type: "website",
     images: [
@@ -23,14 +25,14 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Logo officiel et Insigne de Diplômé - Blessed Wing Tech Academy (BWTA)",
+        alt: "Blessed Wing Association (BWA)",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Blessed Wing Tech Academy (BWTA) | Innovation & Excellence",
-    description: "Portail associatif officiel et inscriptions de la BWTA. Façonnons ensemble les leaders technologiques de demain.",
+    title: "Blessed Wing Association (BWA)",
+    description: "Portail officiel de la Blessed Wing Association (BWA) en Haïti. Engagement, rigueur et développement communautaire.",
     images: ["/og-image.png"],
   },
   icons: {
@@ -46,13 +48,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="fr"
-      className="h-full antialiased"
-    >
+    <html lang="fr" className="h-full antialiased">
       <body className="min-h-full flex flex-col font-sans bg-slate-50 text-slate-900 selection:bg-brand-turquoise selection:text-white">
         <VisitorTracker />
-        {children}
+        <Navbar />
+        <div className="flex-grow flex flex-col">
+          {children}
+        </div>
+        <Footer />
       </body>
     </html>
   );

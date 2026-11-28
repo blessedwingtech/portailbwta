@@ -61,9 +61,13 @@ model Applicant {
   birthDate   DateTime
   gender      String
   nationality String
-  cinNif      String
+  cinNif      String?
   phone       String
   email       String
+  
+  // Pôles et Langues
+  poleInterets String   @default("[]") // JSON array des pôles sélectionnés
+  langues      String?  // JSON array [{langue, niveau}]
   
   // Adresse
   department  String
@@ -86,9 +90,11 @@ model Applicant {
   motivation  String
   availability String  // h/semaine, présentiel/hybride
   
-  // Meta
+  // Meta & Consentement
   applicationStatus String @default("en_attente") // en_attente, retenu, refuse
-  createdAt   DateTime @default(now())
+  consentedAt       DateTime?
+  consentVersion    String?
+  createdAt         DateTime @default(now())
   
   // Relations
   educations   Education[]
@@ -157,4 +163,17 @@ model AuditLog {
   details     String?  // Détail explicatif de l'action
   ipAddress   String?  // IP d'origine de l'administrateur
   createdAt   DateTime @default(now())
+}
+
+model Partner {
+  id          String   @id @default(cuid())
+  name        String
+  category    String   // institutionnel, technique, financier, universitaire, communautaire
+  description String?
+  logoUrl     String?
+  website     String?
+  active      Boolean  @default(true)
+  order       Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
 }

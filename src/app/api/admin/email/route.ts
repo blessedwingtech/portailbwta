@@ -1,10 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { PrismaClient } from '@prisma/client'
+import { prisma } from '@/lib/prisma'
 import nodemailer from 'nodemailer'
 import { getServerSession } from 'next-auth/next'
-import { authOptions } from '../../auth/[...nextauth]/route'
-
-const prisma = new PrismaClient()
+import { authOptions } from '@/lib/auth'
 
 // GET /api/admin/email - Récupérer l'historique et journal des e-mails envoyés
 export async function GET(req: NextRequest) {
