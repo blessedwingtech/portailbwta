@@ -49,7 +49,7 @@ export default function MentionsLegalesPage() {
           <ul className="space-y-2 text-xs sm:text-sm">
             <li><strong>Pôle Numérique &amp; Infrastructures :</strong> Bentzky Louis — <a href="mailto:bentz@bittonik.com" className="text-brand-green hover:underline">bentz@bittonik.com</a></li>
             <li><strong>Pôle Gouvernance, Projets &amp; Recherche :</strong> Luxene Joseph, M. Sc. — <a href="mailto:profluxene@gmail.com" className="text-brand-green hover:underline">profluxene@gmail.com</a></li>
-            <li><strong>Pôle Éducation &amp; Agro-Environnement :</strong> Carlhff V.G.L. Julsaint — <a href="mailto:carlhff@bwa.ht" className="text-brand-green hover:underline">carlhff@bwa.ht</a></li>
+            <li><strong>Pôle Éducation &amp; Agro-Environnement :</strong> Carlhff V.G.L. Julsaint — <a href="tel:+50933550929" className="text-brand-green hover:underline">+509 3355 0929</a></li>
           </ul>
         </section>
 

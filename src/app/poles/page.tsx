@@ -52,7 +52,7 @@ const poles = [
       'Création et gestion d\'établissements scolaires et professionnels modèles',
       'Éducation aux sciences de la vie et de la terre (SVT) et aux enjeux climatiques',
       'Programmes d\'alphabétisation fonctionnelle et numérique dans les zones périurbaines',
-      'Approches pédagogiques inclusives sans barrière financière'
+      'Approches pédagogiques inclusives et accessibles'
     ]
   },
   {

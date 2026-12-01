@@ -58,7 +58,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/rejoindre" className="hover:text-brand-gold transition-colors font-bold text-slate-200">
-                  Appel aux 15 Fondateurs &rarr;
+                  Rejoindre BWA &rarr;
                 </Link>
               </li>
             </ul>
@@ -108,8 +108,8 @@ export default function Footer() {
               </li>
               <li className="space-y-0.5">
                 <span className="text-[11px] text-emerald-400 font-semibold block">Pôle Éducation &amp; Agro</span>
-                <a href="mailto:carlhff@bwa.ht" className="text-slate-300 hover:text-white transition-colors block">
-                  carlhff@bwa.ht
+                <a href="tel:+50933550929" className="text-slate-300 hover:text-white transition-colors block">
+                  +509 3355 0929
                 </a>
               </li>
             </ul>

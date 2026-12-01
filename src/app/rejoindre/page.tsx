@@ -4,7 +4,7 @@ import Link from 'next/link'
 
 export const metadata = {
   title: 'Postuler à BWA | Candidature Membre Fondateur',
-  description: 'Rejoignez la vision associative de Blessed Wing Association (BWA). Déposez votre candidature pour intégrer le noyau des 15 membres fondateurs en Haïti.',
+  description: 'Rejoignez la vision associative de Blessed Wing Association (BWA). Déposez votre candidature pour intégrer le noyau fondateur en Haïti.',
 }
 
 export default function RejoindrePage() {
@@ -25,7 +25,7 @@ export default function RejoindrePage() {
           <div className="space-y-3">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-emerald-400/30 text-emerald-200 text-xs sm:text-sm font-semibold tracking-wide">
               <Target size={14} className="text-brand-gold" />
-              <span>Appel aux 15 Membres Fondateurs &bull; BWA</span>
+              <span>Appel à Candidatures &bull; BWA</span>
             </div>
             <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
               Dossier d&apos;Adhésion &amp; Candidature
@@ -41,7 +41,7 @@ export default function RejoindrePage() {
               </span>
               <span className="inline-flex items-center gap-1.5 bg-emerald-900/60 border border-emerald-700/60 px-3 py-1.5 rounded-xl">
                 <Users size={15} className="text-brand-turquoise" />
-                <span>Sélection compétitive (15 fondateurs retenus)</span>
+                <span>Sélection sur dossier et entretien</span>
               </span>
             </div>
           </div>

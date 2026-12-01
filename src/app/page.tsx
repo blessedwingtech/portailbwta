@@ -52,7 +52,7 @@ export default function HomePage() {
 
           {/* Sous-titre */}
           <p className="text-base sm:text-xl text-emerald-100/90 max-w-3xl mx-auto leading-relaxed font-normal">
-            La <strong>Blessed Wing Association (BWA)</strong> conjugue l&apos;ingénierie numérique, la gouvernance de projet, les sciences de l&apos;éducation et l&apos;agro-environnement. Ensemble, abattons les barrières financières pour propulser le potentiel de nos communautés.
+            La <strong>Blessed Wing Association (BWA)</strong> conjugue l&apos;ingénierie numérique, la gouvernance de projet, les sciences de l&apos;éducation et l&apos;agro-environnement. Ensemble, unissons nos forces pour propulser le potentiel de nos communautés.
           </p>
 
           {/* Boutons d'Action (CTA) */}
@@ -61,7 +61,7 @@ export default function HomePage() {
               href="/rejoindre" 
               className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-brand-gold hover:bg-amber-400 text-slate-950 font-black text-base sm:text-lg py-4 px-9 rounded-full transition-all shadow-xl hover:shadow-2xl hover:scale-[1.03] active:scale-[0.98]"
             >
-              <span>Rejoindre l&apos;Association (15 Retenus)</span>
+              <span>Rejoindre l&apos;Association</span>
               <ArrowRight size={20} />
             </Link>
 
@@ -85,12 +85,12 @@ export default function HomePage() {
               <span className="text-xs sm:text-sm text-emerald-100 font-medium">Pôles d&apos;Action</span>
             </div>
             <div className="bg-white/10 backdrop-blur-md p-4 sm:p-5 rounded-2xl border border-white/10">
-              <span className="block text-2xl sm:text-3xl font-black text-brand-gold">15</span>
-              <span className="text-xs sm:text-sm text-emerald-100 font-medium">Membres Fondateurs</span>
+              <span className="block text-2xl sm:text-3xl font-black text-brand-gold">Nord &amp; Centre</span>
+              <span className="text-xs sm:text-sm text-emerald-100 font-medium">Ancrage Territorial</span>
             </div>
             <div className="bg-white/10 backdrop-blur-md p-4 sm:p-5 rounded-2xl border border-white/10">
-              <span className="block text-2xl sm:text-3xl font-black text-emerald-300">0 Gde</span>
-              <span className="text-xs sm:text-sm text-emerald-100 font-medium">Barrière Financière</span>
+              <span className="block text-2xl sm:text-3xl font-black text-emerald-300">Campus AEM</span>
+              <span className="text-xs sm:text-sm text-emerald-100 font-medium">Lajeune, Haïti</span>
             </div>
           </div>
 
@@ -162,7 +162,7 @@ export default function HomePage() {
                 <span className="text-[11px] font-extrabold uppercase tracking-wider text-brand-green block">Pôle 03</span>
                 <h3 className="text-xl font-black text-slate-900">Éducation &amp; Pédagogie</h3>
                 <p className="text-slate-600 text-sm leading-relaxed">
-                  Sciences de l&apos;éducation, formation des formateurs, gestion d&apos;établissements scolaires et méthodes d&apos;apprentissage actif sans barrière financière.
+                  Sciences de l&apos;éducation, formation des formateurs, gestion d&apos;établissements scolaires et méthodes d&apos;apprentissage actif et inclusif.
                 </p>
               </div>
               <div className="pt-6 border-t border-slate-100 mt-6 flex items-center justify-between text-xs font-bold text-brand-green">
@@ -314,10 +314,10 @@ export default function HomePage() {
                 </p>
               </div>
               <div className="pt-6 border-t border-slate-200/70 mt-6 flex items-center justify-between text-xs">
-                <a href="mailto:carlhff@bwa.ht" className="text-slate-500 hover:text-brand-green font-semibold">
-                  carlhff@bwa.ht
+                <a href="tel:+50933550929" className="text-slate-500 hover:text-brand-green font-semibold">
+                  +509 3355 0929
                 </a>
-                <span className="text-slate-400 font-semibold">+509 3355 0929</span>
+                <span className="text-slate-400 font-semibold">Hinche, Centre</span>
               </div>
             </div>
 
@@ -358,7 +358,7 @@ export default function HomePage() {
               <span className="text-xs font-black text-brand-turquoise uppercase tracking-wider">Phase 01</span>
               <h4 className="text-lg font-black text-slate-900">Appel aux Fondateurs</h4>
               <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                Recruter les 15 membres fondateurs à travers le pays et la diaspora pour structurer les comités exécutifs des 5 pôles.
+                Rassembler les membres fondateurs et alliés stratégiques à travers le pays et la diaspora pour structurer les comités exécutifs des 5 pôles.
               </p>
             </div>
 
@@ -376,7 +376,7 @@ export default function HomePage() {
               <span className="text-xs font-black text-amber-500 uppercase tracking-wider">Phase 03</span>
               <h4 className="text-lg font-black text-slate-900">L&apos;activation Pédagogique</h4>
               <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                Lancement des premières cohortes de formation (tech, gestion, agro) sans barrière financière sur le Campus AEM de Lajeune.
+                Lancement des premières cohortes de formation (tech, gestion, agro) sur le Campus AEM de Lajeune.
               </p>
             </div>
 
@@ -395,7 +395,7 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          SECTION 5 : GRAND APPEL AUX FORCES VIVES (15 RETENUS)
+          SECTION 5 : GRAND APPEL AUX FORCES VIVES
           ========================================================================= */}
       <section className="py-20 sm:py-28 px-4 sm:px-8 lg:px-16 bg-slate-950 text-white relative overflow-hidden">
         
@@ -428,12 +428,12 @@ export default function HomePage() {
                 </p>
               </div>
               <span className="px-3.5 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-500/30 text-emerald-300 font-black text-xs shrink-0">
-                15 Places Retenues
+                Candidatures Ouvertes
               </span>
             </div>
 
             <p className="text-slate-300 text-sm leading-relaxed">
-              Ce premier appel sélectionnera <strong>15 membres fondateurs</strong> répartis entre nos 5 pôles. Les autres postulants resteront inscrits en priorité pour les cohortes d&apos;adhésion générale et la participation aux projets.
+              Cet appel est ouvert aux professionnels, chercheurs, formateurs et porteurs d&apos;initiatives souhaitant s&apos;engager durablement au sein de nos 5 pôles et participer au développement de nos projets.
             </p>
 
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-slate-300">

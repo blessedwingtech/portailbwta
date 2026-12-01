@@ -601,7 +601,7 @@ export default function ApplicationForm() {
             {...register('motivation')} 
             rows={5} 
             className={`w-full border rounded-xl px-4 py-3 bg-white text-slate-900 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-turquoise transition-all shadow-2xs ${errors.motivation ? 'border-rose-500' : 'border-slate-300 hover:border-slate-400'}`} 
-            placeholder="Partagez pourquoi vous souhaitez rejoindre le noyau fondateur de BWA, comment votre expertise contribuera au développement d'Haïti et votre vision de la solidarité sans barrière financière (min. 50 caractères)..."
+            placeholder="Partagez pourquoi vous souhaitez rejoindre le noyau fondateur de BWA, comment votre expertise contribuera au développement d'Haïti et votre vision de la solidarité et de l'impact communautaire (min. 50 caractères)..."
           ></textarea>
           {errors.motivation && <span className="text-xs font-medium text-rose-500">{errors.motivation.message}</span>}
         </div>

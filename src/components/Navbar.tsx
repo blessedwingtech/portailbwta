@@ -77,7 +77,7 @@ export default function Navbar() {
               href="/rejoindre"
               className="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold text-slate-950 bg-brand-gold hover:bg-amber-400 px-4 py-2 rounded-xl transition-all shadow-xs hover:shadow-md hover:scale-[1.02]"
             >
-              <span>Postuler (15 Retenus)</span>
+              <span>Rejoindre BWA</span>
               <ArrowRight size={14} />
             </Link>
           </div>

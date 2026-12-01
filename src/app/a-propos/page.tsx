@@ -63,9 +63,9 @@ export default function AProposPage() {
               <div className="w-12 h-12 rounded-xl bg-teal-100 text-brand-turquoise flex items-center justify-center">
                 <Heart size={24} />
               </div>
-              <h3 className="font-extrabold text-slate-900 text-lg">Zéro Barrière Financière</h3>
+              <h3 className="font-extrabold text-slate-900 text-lg">Inclusion &amp; Accès au Savoir</h3>
               <p className="text-slate-600 text-sm leading-relaxed">
-                Le talent, la motivation et l&apos;envie de contribuer ne doivent jamais être freinés par l&apos;argent. Notre modèle solidaire ouvre l&apos;accès au savoir sans discrimination économique.
+                Le talent, la motivation et l&apos;envie de contribuer sont au cœur de notre démarche. Notre modèle solidaire ouvre l&apos;accès au savoir et aux opportunités avec équité.
               </p>
             </div>
 
@@ -105,7 +105,7 @@ export default function AProposPage() {
         <section className="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 text-center space-y-6">
           <h3 className="text-2xl sm:text-3xl font-extrabold">Participez à la construction de BWA</h3>
           <p className="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
-            Nous recrutons actuellement les 15 membres fondateurs qui façonneront les statuts, les programmes et les premiers déploiements de terrain de l&apos;association.
+            Nous accueillons les professionnels, chercheurs et passionnés souhaitant façonner les programmes et les premiers déploiements de terrain de l&apos;association.
           </p>
           <div>
             <Link

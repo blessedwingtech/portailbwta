@@ -67,7 +67,7 @@ const founders = [
     initials: 'CJ',
     photoUrl: null, // Fallback initiales
     location: 'Hinche (Centre) & Lajeune (Nord)',
-    email: 'carlhff@bwa.ht',
+    email: null as string | null,
     link: null,
     linkLabel: null,
     phone: '+509 3355 0929',
@@ -157,11 +157,15 @@ export default function EquipePage() {
                     <MapPin size={13} className="text-slate-400" />
                     <span>{founder.location}</span>
                   </span>
-                  <span>&bull;</span>
-                  <a href={`mailto:${founder.email}`} className="text-slate-700 hover:text-brand-green flex items-center gap-1 font-semibold">
-                    <Mail size={13} className="text-brand-gold" />
-                    <span>{founder.email}</span>
-                  </a>
+                  {founder.email && (
+                    <>
+                      <span>&bull;</span>
+                      <a href={`mailto:${founder.email}`} className="text-slate-700 hover:text-brand-green flex items-center gap-1 font-semibold">
+                        <Mail size={13} className="text-brand-gold" />
+                        <span>{founder.email}</span>
+                      </a>
+                    </>
+                  )}
                   {founder.phone && (
                     <>
                       <span>&bull;</span>
@@ -236,11 +240,11 @@ export default function EquipePage() {
           </div>
         ))}
 
-        {/* Section Appel aux 15 membres */}
+        {/* Section Appel à Candidatures */}
         <section className="bg-gradient-to-r from-emerald-950 to-slate-900 text-white rounded-3xl p-8 sm:p-12 text-center space-y-6 shadow-xl">
           <h3 className="text-2xl sm:text-3xl font-extrabold">Rejoignez le Noyau Fondateur</h3>
           <p className="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
-            Pour structurer nos 5 pôles d&apos;action, nous ouvrons 15 postes de membres fondateurs aux côtés de notre équipe.
+            Pour structurer nos 5 pôles d&apos;action, nous accueillons des membres fondateurs et collaborateurs engagés aux côtés de notre équipe.
           </p>
           <Link
             href="/rejoindre"
