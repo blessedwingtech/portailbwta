@@ -1,26 +1,34 @@
 import Link from 'next/link'
-import { Laptop, Building2, BookOpen, Sprout, Handshake, ArrowRight, CheckCircle2, Target } from 'lucide-react'
+import { Laptop, Building2, BookOpen, Sprout, Handshake, ArrowRight, CheckCircle2, Target, Users } from 'lucide-react'
 
 export const metadata = {
   title: 'Nos 5 Pôles d\'Expertise | BWA',
-  description: 'Découvrez les 5 pôles d\'intervention de Blessed Wing Association : Numérique, Gouvernance, Éducation, Agro-Environnement et Développement Communautaire.',
+  description: 'Découvrez les 5 pôles d\'intervention de Blessed Wing Association : Numérique, Gouvernance, Éducation, Agro-Environnement et Développement Communautaire, Santé & Droits.',
 }
 
 const poles = [
   {
     num: '01',
     title: 'Numérique & Innovation',
-    subtitle: 'Génie Logiciel, Cloud, Réseaux, Cybersécurité & IA',
+    subtitle: 'Génie Logiciel, Télécoms, Cloud, Cybersécurité & IA',
     icon: Laptop,
     color: 'teal',
     responsable: 'Bentzky Louis (Ingénieur Informaticien)',
     description: 'Ce pôle conçoit, déploie et enseigne les technologies numériques modernes. Notre objectif est de doter les jeunes haïtiens de compétences techniques de classe internationale, adaptées au travail à distance, à l\'entrepreneuriat technologique et aux besoins croissants des institutions locales.',
     axes: [
       'Formation intensive en programmation Full-Stack (Python, Django, Next.js, TypeScript)',
-      'Administration de serveurs Linux, réseaux et infrastructures cloud résilientes',
+      'Administration de serveurs Linux, réseaux, télécommunications et infrastructures cloud résilientes',
       'Sensibilisation et protection en cybersécurité pour les PME et organisations',
-      'Intégration d\'outils d\'Intelligence Artificielle générative et d\'automatisation',
+      'Intégration d\'outils d\'Intelligence Artificielle générative et analyse de données',
       'Bureautique avancée et anglais technique pour le marché international'
+    ],
+    profils: [
+      'Ingénieur informaticien',
+      'Développeur logiciel',
+      'Spécialiste en cybersécurité',
+      'Ingénieur en télécommunications',
+      'Spécialiste en IA',
+      'Analyste de données'
     ]
   },
   {
@@ -37,11 +45,20 @@ const poles = [
       'Collecte et analyse quantitative de données de terrain (KoboToolbox, Power BI, SPSS, R)',
       'Renforcement des capacités institutionnelles des collectivités et municipalités',
       'Recherche universitaire appliquée sur l\'IA et le pilotage de projets territoriaux'
+    ],
+    profils: [
+      'Gestionnaire de projet',
+      'Économiste',
+      'Spécialiste en suivi-évaluation',
+      'Expert en gouvernance locale',
+      'Statisticien',
+      'Enseignant-chercheur',
+      'Spécialiste en ingénierie sociale'
     ]
   },
   {
     num: '03',
-    title: 'Éducation, Pédagogie & Développement Durable',
+    title: 'Éducation & Pédagogie',
     subtitle: 'Sciences de l\'Éducation, Innovation Pédagogique & Établissements',
     icon: BookOpen,
     color: 'purple',
@@ -53,38 +70,64 @@ const poles = [
       'Éducation aux sciences de la vie et de la terre (SVT) et aux enjeux climatiques',
       'Programmes d\'alphabétisation fonctionnelle et numérique dans les zones périurbaines',
       'Approches pédagogiques inclusives et accessibles'
+    ],
+    profils: [
+      'Pédagogue',
+      'Spécialiste en sciences de l\'éducation',
+      'Psychopédagogue',
+      'Enseignant universitaire',
+      'Spécialiste en formation professionnelle',
+      'Gestionnaire d\'établissement scolaire'
     ]
   },
   {
     num: '04',
-    title: 'Agro-Environnement & Sécurité Alimentaire',
-    subtitle: 'Agronomie Durable, Élevage, Pépinières & Reforestation',
+    title: 'Agro-Environnement & Climat',
+    subtitle: 'Agronomie Durable, Eau, Climat, Élevage & Sécurité Alimentaire',
     icon: Sprout,
     color: 'green',
     responsable: 'Carlhff V.G.L. Julsaint & Experts Associés',
-    description: 'Ancré dans les réalités rurales du Nord et du Centre d\'Haïti, ce pôle promeut une agriculture productive, écologique et résiliente face aux dérèglements climatiques, afin d\'assurer la souveraineté alimentaire des communautés.',
+    description: 'Ancré dans les réalités rurales du Nord et du Centre d\'Haïti, ce pôle promeut une agriculture productive, écologique et résiliente face aux dérèglements climatiques, afin d\'assurer la souveraineté alimentaire et la gestion durable de l\'eau.',
     axes: [
       'Techniques d\'agriculture durable, jardins tropicaux améliorés (JTA) et agroécologie',
       'Mise en place et gestion de pépinières communautaires et reboisement de bassins versants',
-      'Amélioration des filières d\'élevage et soins zootechniques locaux',
-      'Protection des sols contre l\'érosion et traitement des ravines',
-      'Valorisation et transformation locale des produits agricoles'
+      'Amélioration des filières d\'élevage, médecine vétérinaire et soins zootechniques locaux',
+      'Gestion hydraulique, protection des sols contre l\'érosion et traitement des ravines',
+      'Adaptation aux changements climatiques et sécurité alimentaire locale'
+    ],
+    profils: [
+      'Ingénieur agronome',
+      'Environnementaliste',
+      'Spécialiste en changements climatiques',
+      'Ingénieur hydraulicien',
+      'Spécialiste en sécurité alimentaire',
+      'Vétérinaire'
     ]
   },
   {
     num: '05',
-    title: 'Développement Communautaire & Juridique',
-    subtitle: 'Mobilisation des Jeunes, Droits & Entrepreneuriat Social',
+    title: 'Développement Communautaire, Santé & Droits',
+    subtitle: 'Santé Communautaire, Mobilisation, Droits & Inclusion Sociale',
     icon: Handshake,
     color: 'amber',
     responsable: 'Direction Collégiale BWA',
-    description: 'Le socle transversal qui fait le pont entre toutes les initiatives. Ce pôle mobilise les forces vives citoyennes, soutient les initiatives des jeunes, éclaire sur les aspects juridiques et promeut l\'économie sociale et solidaire.',
+    description: 'Le socle transversal qui relie santé, droits humains et dynamique citoyenne. Ce pôle mobilise les communautés, promeut la santé publique et la prévention, soutient l\'entrepreneuriat social, éclaire sur les droits fondamentaux et favorise l\'inclusion sociale.',
     axes: [
-      'Animation et mentorat des organisations de jeunesse locales',
-      'Incubation et accompagnement de micro-projets entrepreneuriaux',
-      'Sensibilisation aux droits fondamentaux et formalisation légale des initiatives',
-      'Création de synergies territoriales entre le Nord, le Centre et la Diaspora',
-      'Organisation d\'ateliers civiques, de conférences et de colloques communautaires'
+      'Promotion de la santé communautaire, prévention, nutrition et accompagnement en santé mentale',
+      'Orientation vers les services de soins et actions de sensibilisation sanitaire de terrain',
+      'Animation et mentorat des organisations de jeunesse locales et développement local',
+      'Sensibilisation aux droits fondamentaux, égalité de genre, inclusion sociale et appui juridique',
+      'Incubation d\'initiatives d\'entrepreneuriat social et économie solidaire'
+    ],
+    profils: [
+      'Médecin / Infirmier(ère)',
+      'Spécialiste en santé publique',
+      'Nutritionniste / Psychologue',
+      'Juriste / Avocat',
+      'Sociologue / Travailleur social',
+      'Spécialiste en développement local',
+      'Entrepreneur social',
+      'Spécialiste en genre et inclusion sociale'
     ]
   }
 ]
@@ -169,15 +212,37 @@ export default function PolesPage() {
                 </ul>
               </div>
 
+              <div className="space-y-2.5">
+                <h4 className="text-xs font-extrabold uppercase tracking-wider text-slate-600 flex items-center gap-1.5">
+                  <Users size={14} className="text-brand-turquoise" />
+                  <span>Profils professionnels recherchés :</span>
+                </h4>
+                <div className="flex flex-wrap gap-2">
+                  {pole.profils.map((profil) => (
+                    <span
+                      key={profil}
+                      className="text-xs font-semibold bg-white border border-slate-200 text-slate-700 px-3 py-1.5 rounded-xl shadow-2xs"
+                    >
+                      {profil}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
             </section>
           )
         })}
+
+        {/* Note de transversalité */}
+        <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-5 text-center text-xs sm:text-sm text-emerald-900 font-medium">
+          Ces profils ne sont pas nécessairement exclusifs. Un même professionnel peut apporter des compétences à plusieurs pôles.
+        </div>
 
         {/* CTA Candidature par pôle */}
         <section className="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 text-center space-y-6">
           <h3 className="text-2xl sm:text-3xl font-extrabold">Votre profil correspond à l&apos;un de nos pôles ?</h3>
           <p className="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
-            Dans notre formulaire de candidature, sélectionnez vos pôles d&apos;intérêt et partagez votre expérience pour intégrer l&apos;équipe fondatrice.
+            Dans notre formulaire de candidature, sélectionnez un ou plusieurs pôles d&apos;intérêt et partagez votre expérience pour intégrer l&apos;équipe fondatrice.
           </p>
           <Link
             href="/rejoindre"

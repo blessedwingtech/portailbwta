@@ -10,12 +10,12 @@ export const metadata: Metadata = {
     default: "Blessed Wing Association (BWA) | Organisation Pluridisciplinaire en Haïti",
     template: "%s | BWA"
   },
-  description: "Portail officiel de la Blessed Wing Association (BWA), basée au Campus AEM, Lajeune, Département du Nord, Haïti. Une convergence d'expertises en numérique, gouvernance, éducation, agro-environnement et développement communautaire.",
-  keywords: ["BWA", "Blessed Wing Association", "Campus AEM", "Lajeune", "Nord", "Hinche", "Haïti", "Gouvernance", "Numérique", "Éducation", "Agronomie", "Développement Durable"],
+  description: "Portail officiel de la Blessed Wing Association (BWA), basée en Haïti (Nord & Centre). Une convergence d'expertises en numérique, gouvernance, éducation, agro-environnement, santé et développement communautaire.",
+  keywords: ["BWA", "Blessed Wing Association", "Nord", "Hinche", "Haïti", "Gouvernance", "Numérique", "Éducation", "Agronomie", "Santé", "Développement Durable"],
   authors: [{ name: "Conseil Exécutif BWA", url: "https://bwta.bittonik.com" }],
   openGraph: {
     title: "Blessed Wing Association (BWA) | Alliance & Développement Durable",
-    description: "Organisation pluridisciplinaire haïtienne : Numérique, Gouvernance, Éducation, Agro-environnement et Développement communautaire.",
+    description: "Organisation pluridisciplinaire haïtienne : Numérique, Gouvernance, Éducation, Agro-environnement, Santé et Développement communautaire.",
     url: "https://bwta.bittonik.com",
     siteName: "Portail BWA",
     locale: "fr_HT",

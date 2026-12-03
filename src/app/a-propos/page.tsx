@@ -40,10 +40,10 @@ export default function AProposPage() {
             </h2>
           </div>
           <p className="text-slate-700 text-base sm:text-lg leading-relaxed">
-            Fondée à Lajeune (Campus AEM, Département du Nord), avec un rayonnement actif vers le Centre (Hinche) et tout le pays, la <strong>Blessed Wing Association (BWA)</strong> est une initiative associative autonome née du constat qu&apos;aucun défi complexe ne peut être résolu en silo.
+            Implantée dans le Nord et le Centre d&apos;Haïti avec un rayonnement national, la <strong>Blessed Wing Association (BWA)</strong> est une initiative associative autonome née du constat qu&apos;aucun défi complexe ne peut être résolu en silo.
           </p>
           <p className="text-slate-700 text-base sm:text-lg leading-relaxed">
-            Pour bâtir un développement pérenne, il est impératif de conjuguer la puissance transformatrice des <strong>technologies numériques</strong>, la rigueur de la <strong>gouvernance de projet et de la recherche</strong>, et l&apos;ancrage vital des <strong>sciences de l&apos;éducation, de l&apos;environnement et de l&apos;agronomie</strong>.
+            Pour bâtir un développement pérenne, il est impératif de conjuguer la puissance transformatrice des <strong>technologies numériques</strong>, la rigueur de la <strong>gouvernance de projet et de la recherche</strong>, et l&apos;ancrage vital des <strong>sciences de l&apos;éducation, de l&apos;environnement, de la santé communautaire et de l&apos;agronomie</strong>.
           </p>
         </section>
 
@@ -75,7 +75,7 @@ export default function AProposPage() {
               </div>
               <h3 className="font-extrabold text-slate-900 text-lg">Ancrage Territorial</h3>
               <p className="text-slate-600 text-sm leading-relaxed">
-                Des actions conçues avec et pour les communautés locales, du Nord (Lajeune, Cap-Haïtien) au Centre (Hinche, Thomonde) et dans la diaspora.
+                Des actions conçues avec et pour les communautés locales, du Nord (Cap-Haïtien et communes avoisinantes) au Centre (Hinche, Thomonde) et dans la diaspora.
               </p>
             </div>
 

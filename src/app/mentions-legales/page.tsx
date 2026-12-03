@@ -36,7 +36,7 @@ export default function MentionsLegalesPage() {
           </p>
           <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-1 text-xs sm:text-sm">
             <p className="font-bold text-slate-900">Blessed Wing Association (BWA)</p>
-            <p>Campus AEM, Lajeune, Département du Nord, République d&apos;Haïti</p>
+            <p>Nord &amp; Centre, République d&apos;Haïti</p>
             <p className="text-slate-500">Statut : Initiative associative en cours d&apos;enregistrement et d&apos;homologation officielle.</p>
           </div>
         </section>

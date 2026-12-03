@@ -12,56 +12,63 @@ const POLES_LIST = [
   'Gouvernance, Projets & Recherche',
   'Éducation, Pédagogie & Développement Durable',
   'Agro-Environnement & Sécurité Alimentaire',
-  'Développement Communautaire & Juridique'
+  'Développement Communautaire, Santé & Droits'
 ]
 
 // Expertises associées par pôle
 const EXPERTISES_BY_POLE: Record<string, string[]> = {
   'Numérique & Innovation': [
-    'Développement Web & Mobile',
-    'Réseaux & Infrastructure IT',
+    'Génie Logiciel / Développement Web & Mobile',
+    'Réseaux, Télécommunications & Infrastructure IT',
     'Cybersécurité & Cloud',
-    'Intelligence Artificielle & Data',
+    'Intelligence Artificielle & Data Science',
+    'Analyse de Données (Data Analyst)',
     'Design / Infographie / UI-UX',
-    'Bureautique Avancée',
-    'Support IT & Maintenance',
+    'Bureautique Avancée & Support IT',
     'Autre domaine numérique'
   ],
   'Gouvernance, Projets & Recherche': [
     'Gestion & Pilotage de Projets',
+    'Économie & Finances Publiques',
     'Suivi-Évaluation (M&E) & ATPR',
-    'Ingénierie Sociale & Diagnostic',
+    'Statistiques & Analyse Quantitative',
     'Gouvernance Locale & Décentralisation',
+    'Ingénierie Sociale & Diagnostic',
     'Mobilisation de Financements (Bailleurs)',
-    'Analyse de Données (Kobo, Power BI, SPSS)',
-    'Recherche & Publications Scientifiques',
+    'Enseignement Supérieur & Recherche Appliquée',
     'Autre domaine gouvernance'
   ],
   'Éducation, Pédagogie & Développement Durable': [
-    'Sciences de l\'Éducation & Didactique',
-    'Formation des Enseignants & Maîtres',
+    'Sciences de l\'Éducation & Pédagogie',
+    'Psychopédagogie & Accompagnement',
+    'Enseignement Universitaire',
+    'Formation Professionnelle & Continue',
     'Gestion d\'Établissements Scolaires',
-    'Formation Professionnelle Continue',
     'Sciences de la Vie et de la Terre (SVT)',
     'Pédagogie Active & E-Learning',
     'Autre domaine éducatif'
   ],
   'Agro-Environnement & Sécurité Alimentaire': [
     'Agronomie & Agriculture Durable',
-    'Jardins Tropicaux Améliorés (JTA)',
-    'Gestion des Bassins Versants & Érosion',
-    'Élevage & Zootechnie',
-    'Pépinières & Reforestation',
+    'Environnement & Changements Climatiques',
+    'Génie Hydraulique & Gestion de l\'Eau',
+    'Médecine Vétérinaire & Zootechnie',
     'Sécurité & Souveraineté Alimentaire',
-    'Autre domaine environnemental'
+    'Jardins Tropicaux Améliorés (JTA) & Pépinières',
+    'Gestion des Bassins Versants & Érosion',
+    'Autre domaine agro-environnemental'
   ],
-  'Développement Communautaire & Juridique': [
-    'Mobilisation Communautaire & Jeunesse',
-    'Sciences Juridiques & Droits',
+  'Développement Communautaire, Santé & Droits': [
+    'Médecine & Soins Infirmiers',
+    'Santé Publique & Santé Communautaire',
+    'Nutrition, Épidémiologie & Prévention',
+    'Psychologie & Santé Mentale',
+    'Sciences Juridiques / Droit / Avocat',
+    'Sociologie & Travail Social',
+    'Développement Local & Mobilisation Jeunesse',
     'Entrepreneuriat Social & ESS',
-    'Animation & Médiation Territoriale',
-    'Relations Publiques & Communication',
-    'Autre engagement civique'
+    'Genre & Inclusion Sociale',
+    'Autre engagement communautaire ou santé'
   ]
 }
 
@@ -297,17 +304,20 @@ export default function ApplicationForm() {
                 <div className="space-y-0.5">
                   <span className="text-sm font-bold text-slate-900 block leading-snug">{pole}</span>
                   <span className="text-[11px] text-slate-500 block">
-                    {pole === 'Numérique & Innovation' && 'Génie logiciel, cloud, cybersécurité, IA'}
-                    {pole === 'Gouvernance, Projets & Recherche' && 'Suivi-évaluation, financements bailleurs, data'}
-                    {pole === 'Éducation, Pédagogie & Développement Durable' && 'Formation maîtres, gestion d\'écoles, SVT'}
-                    {pole === 'Agro-Environnement & Sécurité Alimentaire' && 'Agronomie durable, pépinières, zootechnie'}
-                    {pole === 'Développement Communautaire & Juridique' && 'Jeunesse, entrepreneuriat social, droits'}
+                    {pole === 'Numérique & Innovation' && 'Génie logiciel, télécoms, cybersécurité, IA, data'}
+                    {pole === 'Gouvernance, Projets & Recherche' && 'Gestion projets, économie, M&E, statistiques, recherche'}
+                    {pole === 'Éducation, Pédagogie & Développement Durable' && 'Pédagogie, psychopédagogie, formation pro, écoles'}
+                    {pole === 'Agro-Environnement & Sécurité Alimentaire' && 'Agronomie, climat, hydraulique, vétérinaire'}
+                    {pole === 'Développement Communautaire, Santé & Droits' && 'Santé communautaire, droits, travail social, genre & inclusion'}
                   </span>
                 </div>
               </label>
             )
           })}
         </div>
+        <p className="text-[11px] text-slate-500 italic">
+          Ces profils ne sont pas nécessairement exclusifs. Un même professionnel peut cocher et apporter des compétences à plusieurs pôles.
+        </p>
         {errors.poleInterets && <p className="text-xs font-medium text-rose-500">{errors.poleInterets.message}</p>}
       </section>
 
@@ -388,7 +398,7 @@ export default function ApplicationForm() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-2">
           <InputField label="Commune / Ville" name="commune" required error={errors.commune} placeholder="Ex: Cap-Haïtien, Hinche, Pignon..." />
-          <InputField label="Section communale / Quartier" name="section" required error={errors.section} placeholder="Ex: Lajeune, Centre, Thomonde..." />
+          <InputField label="Section communale / Quartier" name="section" required error={errors.section} placeholder="Ex: Centre, Thomonde, Haut-du-Cap..." />
           <div className="sm:col-span-2">
             <InputField label="Adresse précise" name="address" required error={errors.address} placeholder="Numéro, rue, quartier..." />
           </div>
@@ -606,7 +616,7 @@ export default function ApplicationForm() {
           {errors.motivation && <span className="text-xs font-medium text-rose-500">{errors.motivation.message}</span>}
         </div>
 
-        <InputField label="Disponibilité & Mode d'implication" name="availability" required error={errors.availability} placeholder="Ex: 8h/semaine (Présentiel Lajeune / Hybride / En ligne)..." />
+        <InputField label="Disponibilité & Mode d'implication" name="availability" required error={errors.availability} placeholder="Ex: 8h/semaine (Présentiel Nord/Centre, Hybride ou En ligne)..." />
 
         {/* Références */}
         <div className="pt-6 border-t border-slate-100 space-y-4">

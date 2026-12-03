@@ -30,11 +30,11 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-xs text-slate-400 leading-relaxed">
-              <strong>Blessed Wing Association</strong> est une organisation pluridisciplinaire unissant le numérique, la gouvernance, l&apos;éducation, l&apos;agro-environnement et le développement communautaire.
+              <strong>Blessed Wing Association</strong> est une organisation pluridisciplinaire unissant le numérique, la gouvernance, l&apos;éducation, l&apos;agro-environnement, la santé et le développement communautaire.
             </p>
             <div className="flex items-start gap-2 text-xs text-slate-400">
               <MapPin size={14} className="text-brand-turquoise shrink-0 mt-0.5" />
-              <span>Campus AEM, Lajeune, Département du Nord, Haïti</span>
+              <span>Nord &amp; Centre, République d&apos;Haïti</span>
             </div>
           </div>
 
@@ -83,7 +83,7 @@ export default function Footer() {
                 <Link href="/poles" className="hover:text-slate-300 transition-colors">Agro-Environnement &amp; Climat</Link>
               </li>
               <li>
-                <Link href="/poles" className="hover:text-slate-300 transition-colors">Développement Communautaire</Link>
+                <Link href="/poles" className="hover:text-slate-300 transition-colors">Développement Communautaire, Santé &amp; Droits</Link>
               </li>
             </ul>
           </div>

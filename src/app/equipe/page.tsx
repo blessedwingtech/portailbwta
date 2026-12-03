@@ -15,7 +15,7 @@ const founders = [
     avatarBg: 'bg-brand-green',
     initials: 'BL',
     photoUrl: '/ba.png', // Photo existante
-    location: 'Lajeune, Nord, Haïti',
+    location: 'Nord, Haïti',
     email: 'bentz@bittonik.com',
     link: 'https://bentz.bittonik.com',
     linkLabel: 'Portfolio Officiel',
@@ -66,7 +66,7 @@ const founders = [
     avatarBg: 'bg-brand-gold',
     initials: 'CJ',
     photoUrl: null, // Fallback initiales
-    location: 'Hinche (Centre) & Lajeune (Nord)',
+    location: 'Hinche (Centre) & Nord, Haïti',
     email: null as string | null,
     link: null,
     linkLabel: null,

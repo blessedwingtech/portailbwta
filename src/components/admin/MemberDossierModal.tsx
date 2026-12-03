@@ -436,7 +436,7 @@ export default function MemberDossierModal({
             <div className="flex justify-between items-center text-xs text-slate-600 mb-8 font-serif">
               <span>Cote Dossier Membre : BWTA-MBR-{applicant.id.slice(-6).toUpperCase()}</span>
               <span>Validé par le Conseil de Direction BWTA</span>
-              <span>Fait à Lajeune (local Campus AEM), le {new Date().toLocaleDateString('fr-FR')}</span>
+              <span>Fait en Haïti, le {new Date().toLocaleDateString('fr-FR')}</span>
             </div>
             <div className="grid grid-cols-2 gap-12 font-serif text-sm">
               <div className="border p-6 h-36 rounded-lg text-center flex flex-col justify-between">

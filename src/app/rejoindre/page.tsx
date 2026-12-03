@@ -31,7 +31,7 @@ export default function RejoindrePage() {
               Dossier d&apos;Adhésion &amp; Candidature
             </h1>
             <p className="text-emerald-100/90 text-sm sm:text-base md:text-lg leading-relaxed max-w-3xl">
-              La <strong>Blessed Wing Association (BWA)</strong> rassemble des compétences transversales. Que vous soyez <strong className="text-white">professionnel du numérique</strong>, <strong className="text-white">gestionnaire de projet</strong>, <strong className="text-white">formateur / pédagogue</strong>, <strong className="text-white">agronome</strong>, <strong className="text-white">juriste</strong> ou <strong className="text-white">entrepreneur social</strong>, remplissez ce formulaire pour participer à la structuration de nos 5 pôles d&apos;action.
+              La <strong>Blessed Wing Association (BWA)</strong> rassemble des compétences transversales. Que vous soyez <strong className="text-white">professionnel du numérique</strong>, <strong className="text-white">gestionnaire de projet</strong>, <strong className="text-white">pédagogue</strong>, <strong className="text-white">agronome</strong>, <strong className="text-white">professionnel de la santé</strong>, <strong className="text-white">juriste</strong> ou <strong className="text-white">entrepreneur social</strong>, remplissez ce formulaire pour participer à la structuration de nos 5 pôles d&apos;action.
             </p>
 
             <div className="pt-2 flex flex-wrap gap-3 text-xs sm:text-sm text-emerald-200 font-medium">

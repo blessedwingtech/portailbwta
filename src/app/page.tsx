@@ -42,7 +42,7 @@ export default function HomePage() {
           {/* Badge officiel */}
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-emerald-200 text-xs sm:text-sm font-semibold tracking-wide">
             <Globe size={15} className="text-brand-gold animate-pulse" />
-            <span>Association Pluridisciplinaire &bull; Campus AEM, Lajeune, Haïti</span>
+            <span>Association Pluridisciplinaire &bull; Nord &amp; Centre, Haïti</span>
           </div>
 
           {/* Grand Titre */}
@@ -52,7 +52,7 @@ export default function HomePage() {
 
           {/* Sous-titre */}
           <p className="text-base sm:text-xl text-emerald-100/90 max-w-3xl mx-auto leading-relaxed font-normal">
-            La <strong>Blessed Wing Association (BWA)</strong> conjugue l&apos;ingénierie numérique, la gouvernance de projet, les sciences de l&apos;éducation et l&apos;agro-environnement. Ensemble, unissons nos forces pour propulser le potentiel de nos communautés.
+            La <strong>Blessed Wing Association (BWA)</strong> conjugue l&apos;ingénierie numérique, la gouvernance de projet, les sciences de l&apos;éducation, l&apos;agro-environnement et la santé communautaire. Ensemble, unissons nos forces pour propulser le potentiel de nos communautés.
           </p>
 
           {/* Boutons d'Action (CTA) */}
@@ -89,8 +89,8 @@ export default function HomePage() {
               <span className="text-xs sm:text-sm text-emerald-100 font-medium">Ancrage Territorial</span>
             </div>
             <div className="bg-white/10 backdrop-blur-md p-4 sm:p-5 rounded-2xl border border-white/10">
-              <span className="block text-2xl sm:text-3xl font-black text-emerald-300">Campus AEM</span>
-              <span className="text-xs sm:text-sm text-emerald-100 font-medium">Lajeune, Haïti</span>
+              <span className="block text-2xl sm:text-3xl font-black text-emerald-300">100%</span>
+              <span className="text-xs sm:text-sm text-emerald-100 font-medium">Pluridisciplinaire</span>
             </div>
           </div>
 
@@ -196,9 +196,9 @@ export default function HomePage() {
                   <Handshake size={24} />
                 </div>
                 <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-700 block">Pôle 05</span>
-                <h3 className="text-xl font-black text-slate-900">Développement Communautaire &amp; Droits</h3>
+                <h3 className="text-xl font-black text-slate-900">Développement Communautaire, Santé &amp; Droits</h3>
                 <p className="text-slate-600 text-sm leading-relaxed max-w-2xl">
-                  Mobilisation citoyenne des jeunes, entrepreneuriat social, accompagnement juridique et renforcement du tissu associatif dans le Nord, le Centre et avec la diaspora.
+                  Santé communautaire et prévention, mobilisation citoyenne des jeunes, entrepreneuriat social, accompagnement juridique, inclusion et renforcement du tissu associatif en Haïti et dans la diaspora.
                 </p>
               </div>
               <div className="pt-6 border-t border-slate-100 mt-6 flex items-center justify-between text-xs font-bold text-brand-green">
@@ -376,7 +376,7 @@ export default function HomePage() {
               <span className="text-xs font-black text-amber-500 uppercase tracking-wider">Phase 03</span>
               <h4 className="text-lg font-black text-slate-900">L&apos;activation Pédagogique</h4>
               <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                Lancement des premières cohortes de formation (tech, gestion, agro) sur le Campus AEM de Lajeune.
+                Lancement des premières cohortes de formation et actions pilotes (tech, gestion, agro, santé communautaire) dans le Nord et le Centre.
               </p>
             </div>
 
@@ -412,7 +412,7 @@ export default function HomePage() {
               Rejoignez le Noyau Fondateur BWA
             </h2>
             <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
-              Vous êtes <strong>ingénieur</strong>, <strong>gestionnaire de projet</strong>, <strong>enseignant</strong>, <strong>agronome</strong>, <strong>juriste</strong> ou <strong>entrepreneur social</strong> ? Vos compétences peuvent transformer concrètement des trajectoires de vie.
+              Vous êtes <strong>ingénieur</strong>, <strong>gestionnaire de projet</strong>, <strong>enseignant</strong>, <strong>agronome</strong>, <strong>professionnel de la santé</strong>, <strong>juriste</strong> ou <strong>entrepreneur social</strong> ? Vos compétences peuvent transformer concrètement des trajectoires de vie.
             </p>
           </div>
 
