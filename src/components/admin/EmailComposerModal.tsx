@@ -14,7 +14,7 @@ export default function EmailComposerModal({
 }) {
   const [recipientList, setRecipientList] = useState(recipients)
   const [subject, setSubject] = useState('')
-  const [body, setBody] = useState(`Bonjour,\n\n\n\nCordialement,\nLe Bureau de Direction BWTA\nBlessed Wing Tech Academy\nhttps://bwta.bittonik.com`)
+  const [body, setBody] = useState(`Bonjour,\n\n\n\nCordialement,\nLe Bureau de Direction BWA\nBlessed Wing Association\nhttps://bwta.bittonik.com`)
   const [isSending, setIsSending] = useState(false)
   const [error, setError] = useState('')
   const [success, setSuccess] = useState('')
@@ -78,7 +78,7 @@ export default function EmailComposerModal({
             </div>
             <div>
               <h3 className="text-lg sm:text-xl font-extrabold text-brand-green">
-                Communication &amp; Messagerie BWTA
+                Communication &amp; Messagerie BWA
               </h3>
               <p className="text-xs text-slate-500 font-medium">
                 Envoi depuis : <strong className="text-slate-800">contact@bittonik.com</strong> (mail.bittonik.com)
@@ -164,7 +164,7 @@ export default function EmailComposerModal({
                 required
                 value={subject}
                 onChange={e => setSubject(e.target.value)}
-                placeholder="Ex: Convocation Entretien BWTA / Confirmation d'admission"
+                placeholder="Ex: Convocation Entretien BWA / Confirmation d'adhésion"
                 className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-turquoise"
               />
             </div>

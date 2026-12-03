@@ -55,10 +55,30 @@ export async function POST(req: NextRequest) {
     const smtpPort = Number(process.env.SMTP_PORT || 465)
     const smtpUser = process.env.SMTP_USER || 'contact@bittonik.com'
     const smtpPass = process.env.SMTP_PASS || ''
-    const smtpFrom = process.env.SMTP_FROM || '"BWTA - Blessed Wing Tech Academy" <contact@bittonik.com>'
+    const smtpFrom = process.env.SMTP_FROM || `"BWA - Blessed Wing Association" <${smtpUser}>`
 
     let sendStatus = 'envoyé'
     let errorMessage = null
+
+    const escapeHtml = (text: string) =>
+      text
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+
+    const htmlBody = `<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="utf-8" /></head>
+<body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; color: #1e293b; line-height: 1.6; max-width: 640px; margin: 0 auto; padding: 20px;">
+  <div style="border-bottom: 3px solid #065f46; padding-bottom: 12px; margin-bottom: 20px;">
+    <strong style="color: #065f46; font-size: 16px;">Blessed Wing Association (BWA)</strong>
+  </div>
+  <div style="font-size: 14px; white-space: pre-line;">${escapeHtml(emailBody).replace(/\n/g, '<br/>')}</div>
+  <div style="margin-top: 28px; padding-top: 12px; border-top: 1px solid #e2e8f0; font-size: 12px; color: #64748b;">
+    Message envoyé depuis le portail BWA &bull; <a href="https://bwta.bittonik.com" style="color: #065f46;">bwta.bittonik.com</a>
+  </div>
+</body>
+</html>`
 
     // Envoi réel via Nodemailer si le mot de passe SMTP est renseigné
     if (smtpPass) {
@@ -77,22 +97,17 @@ export async function POST(req: NextRequest) {
           },
         })
 
-        // On envoie le message en CCI (bcc) s'il y a plusieurs destinataires pour protéger la confidentialité !
-        const mailOptions: any = {
-          from: smtpFrom,
-          subject: subject.trim(),
-          html: emailBody.replace(/\n/g, '<br/>'),
-          text: emailBody,
+        // Envoi individuel par destinataire (évite le To: soi-même + BCC qui déclenche les filtres anti-spam Gmail)
+        for (const recipient of recipientArray) {
+          await transporter.sendMail({
+            from: smtpFrom,
+            replyTo: smtpUser,
+            to: recipient,
+            subject: subject.trim(),
+            html: htmlBody,
+            text: emailBody,
+          })
         }
-
-        if (recipientArray.length === 1) {
-          mailOptions.to = recipientArray[0]
-        } else {
-          mailOptions.to = smtpUser // expéditeur en "To" principal
-          mailOptions.bcc = recipientArray // destinataires réels en CCI
-        }
-
-        await transporter.sendMail(mailOptions)
       } catch (err: any) {
         console.error("Erreur SMTP Nodemailer:", err)
         sendStatus = 'échec'
