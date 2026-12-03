@@ -71,6 +71,10 @@ export async function POST(req: NextRequest) {
             user: smtpUser,
             pass: smtpPass,
           },
+          tls: {
+            // Tolère le certificat Mailcow local en attendant le renouvellement SSL SMTP
+            rejectUnauthorized: process.env.SMTP_TLS_REJECT_UNAUTHORIZED === 'true',
+          },
         })
 
         // On envoie le message en CCI (bcc) s'il y a plusieurs destinataires pour protéger la confidentialité !
